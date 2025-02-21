@@ -477,7 +477,7 @@ void app_main_handler(void)
             {
                 adc_sample_done = 0;
                 
-                if((ABS(samp_datas[3],samp_datas_old[3]) > 12))  /*1度的变化引起上报*/ 
+                if((ABS(samp_datas[3],samp_datas_old[3]) > 10))  /*1度的变化引起上报*/ 
                 {
                     wakeup_times = 0;              /*推迟强制上报数据*/
                     

@@ -491,54 +491,12 @@ void app_main_handler(void)
                 pt100_adc >>= 1;
                 
                 pt100_resister = ((float)pt100_adc*430.0)/32768.0;   //计算出PT100的阻值    
-
-//                ad_chip_power_off();         //到此处，AD芯片就可以掉电了
-
 				pt100_temperature = CalculateTemperature(pt100_resister);
-				if(pt100_temperature > 0)
-				{
-					if(pt100_temperature <= 60.0)
-					{
-						pt100_temperature += 1.5;
-					}
-					else if(pt100_temperature <= 100.0)
-					{
-						pt100_temperature += 3.0;
-					}
-					else if(pt100_temperature <= 130.0)
-					{
-						pt100_temperature += 4.0;
-					}
-					else if(pt100_temperature <= 160.0)
-					{
-						pt100_temperature += 5.0;
-					}
-					else if(pt100_temperature <= 190.0)
-					{
-						pt100_temperature += 7.0;
-					}
-					else if(pt100_temperature <= 210.0)
-					{
-						pt100_temperature += 8.0;
-					}
-					else if(pt100_temperature <= 230.0)
-					{
-						pt100_temperature += 10.0;
-					}
-					else if(pt100_temperature <= 260.0)
-					{
-						pt100_temperature += 12.0;
-					}
-					else if(pt100_temperature <= 290.0)
-					{
-						pt100_temperature += 15.0;
-					}
-				}
 				
 				pt100_temperature *= 10;
 				samp_datas[2] = (int16_t)pt100_temperature;
                 
-                if(ABS(samp_datas[2],samp_datas_old[2]) > 15)  /*1度  变化引起上报*/ 
+                if(ABS(samp_datas[2],samp_datas_old[2]) > 10)  /*1度  变化引起上报*/ 
                 {
                     wakeup_times = 0;              /*推迟4h强制上报数据*/
                     
