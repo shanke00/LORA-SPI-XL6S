@@ -1,0 +1,73 @@
+Designator Footprint               Mid X         Mid Y         Ref X         Ref Y         Pad X         Pad Y TB      Rotation Comment        
+
+TP102      TP0.8                 2680mil       2500mil       2680mil       2500mil       2680mil       2500mil  T         90.00 TPoint         
+TP101      TP0.8                 2410mil       2500mil       2410mil       2500mil       2410mil       2500mil  T         90.00 TPoint         
+TP100      TP0.8                 1525mil       2675mil       1525mil       2675mil       1525mil       2675mil  T         90.00 TPoint         
+TP402      TP0.8                 2160mil       1840mil       2160mil       1840mil       2160mil       1840mil  T         90.00 TPoint         
+TP401      TP0.8                 2160mil       1935mil       2160mil       1935mil       2160mil       1935mil  T         90.00 TPoint         
+TP400      TP0.8                 2160mil       2110mil       2160mil       2110mil       2160mil       2110mil  T         90.00 TPoint         
+C308       0603C             2205.748mil   1680.001mil   2205.748mil   1680.001mil   2205.748mil   1710.316mil  T        270.00 30pF/50V       
+T100       IPEX              2406.197mil    441.185mil       2470mil        415mil   2470.173mil    414.591mil  T        180.00 IPEX           
+R306       0402R                 2405mil        615mil       2405mil        615mil       2405mil    594.134mil  T         90.00 0Ω            
+C307       0402C                 2425mil        545mil       2425mil        545mil   2445.866mil        545mil  T        180.00 NC             
+C306       0402C                 2385mil        685mil       2385mil        685mil   2364.134mil        685mil  T        360.00 NC             
+U301       DFN-8_5*6         2885.126mil   1215.409mil       2885mil       1215mil   2810.126mil   1104.543mil  T          0.00 SMD_SIM        
+U300       NB86-G_XAC            2280mil       1160mil       2280mil       1160mil   1972.913mil       1460mil  T        180.00 NB86-G_XAC     
+U200       TSSOP20               2785mil       1965mil       2785mil       1965mil   2659.016mil   2080.157mil  T        270.00 STM8L051F3P6   
+U100       SANMIN_PLB03A          355mil       1610mil        355mil       1610mil    153.425mil    860.591mil  T         90.00 AC-DC-Module   
+R407       0603R                 1855mil        920mil       1855mil        920mil       1855mil    889.685mil  T         90.00 10K            
+R406       0603R                 1855mil        790mil       1855mil        790mil       1855mil    820.315mil  T        270.00 10K            
+R405       0603R                 1900mil       1725mil       1900mil       1725mil   1869.685mil       1725mil  T        360.00 1K             
+R404       0603R                 1900mil       1935mil       1900mil       1935mil   1869.685mil       1935mil  T        360.00 1K             
+R403       0603R                 1900mil       2145mil       1900mil       2145mil   1869.685mil       2145mil  T        360.00 1K             
+R402       0603R                 1900mil       1865mil       1900mil       1865mil   1869.685mil       1865mil  T        360.00 110K           
+R401       0603R                 1900mil       2075mil       1900mil       2075mil   1869.685mil       2075mil  T        360.00 110K           
+R400       0603R                 1900mil       2285mil       1900mil       2285mil   1869.685mil       2285mil  T        360.00 110K           
+R305       0603R                 2810mil        725mil       2810mil        725mil   2840.315mil        725mil  T        180.00 10K            
+R304       0603R                 2810mil        795mil       2810mil        795mil   2779.685mil        795mil  T        360.00 470Ω          
+R303       0603R                 2810mil        865mil       2810mil        865mil   2779.685mil        865mil  T        360.00 470Ω          
+P402       XH2.54-5P             1685mil        905mil       1685mil        905mil       1685mil        705mil  T         90.00 Header 5       
+P401       XH2.54-4P             1685mil       1475mil       1685mil       1475mil       1685mil       1325mil  T         90.00 Header 4       
+P400       XH2.54-4P             1685mil       1995mil       1685mil       1995mil       1685mil       1845mil  T         90.00 Header 4       
+P200       HDR1X4                2765mil       2285mil       2915mil       2285mil       2915mil       2285mil  T        180.00 调试端子接口   
+L100       SMD_2.5*2.0            555mil       2535mil        555mil       2535mil        555mil     2492.5mil  T         90.00 10uH/500mA     
+D100       SMB                   2190mil       2695mil       2190mil       2695mil   2276.614mil       2695mil  T        360.00 SMBJ7.0A       
+C402       0603C                 1900mil       2005mil       1900mil       2005mil   1869.685mil       2005mil  T        360.00 30pF/50V       
+C401       0603C                 1900mil       1795mil       1900mil       1795mil   1869.685mil       1795mil  T        360.00 30pF/50V       
+C400       0603C                 1900mil       2215mil       1900mil       2215mil   1869.685mil       2215mil  T        360.00 30pF/50V       
+C305       0603C                 2720mil       1515mil       2720mil       1515mil       2720mil   1484.685mil  T         90.00 0.1uF/50V      
+C301       0603C             2140.748mil   1680.001mil   2140.748mil   1680.001mil   2140.748mil   1710.316mil  T        270.00 0.1uF/50V      
+C300       0603C             2275.748mil   1680.002mil   2275.748mil   1680.001mil   2275.748mil   1649.687mil  T         90.00 0.01uF/50V     
+C202       0603C                 2530mil       1915mil       2530mil       1915mil       2530mil   1884.685mil  T         90.00 0.1uF/50V      
+C201       0603C                 2460mil       1915mil       2460mil       1915mil       2460mil   1884.685mil  T         90.00 0.1uF/50V      
+C200       0603C                 2390mil       1915mil       2390mil       1915mil       2390mil   1884.685mil  T         90.00 0.1uF/50V      
+C101       0603C                 1940mil       2685mil       1940mil       2685mil       1940mil   2715.315mil  T        270.00 1uF/50V        
+C100       CAP-8                 1710mil       2555mil       1710mil       2555mil       1710mil   2623.898mil  T        270.00 680uF/10V      
+P100       WJ2EDGV-5.08-2P        355mil        585mil        355mil        585mil        455mil        585mil  T        180.00 螺钉式接线端子5.08-2P
+D200       0603_LED              3060mil       2565mil       3060mil       2565mil       3060mil   2595.315mil  T         90.00 蓝色LED灯      
+R200       0603R                 3060mil       2415mil       3060mil       2415mil       3060mil   2384.685mil  T         90.00 1K             
+C203       0603C                 2455mil       2065mil       2455mil       2065mil       2455mil   2095.315mil  T        270.00 0.1uF/50V      
+R201       0603R                 2385mil       2065mil       2385mil       2065mil       2385mil   2034.685mil  T         90.00 10K            
+C102       0603C                 2440mil       2575mil       2440mil       2575mil   2470.315mil       2575mil  T        180.00 1uF/50V        
+C103       0603C                 2570mil       2575mil       2570mil       2575mil   2600.315mil       2575mil  T        180.00 0.01uF/50V     
+C104       0603C                 2600mil       2685mil       2600mil       2685mil       2600mil   2654.685mil  T         90.00 1uF/50V        
+D101       SOD-123               1940mil       2495mil       1940mil       2495mil       1940mil   2553.071mil  T         90.00 SS14           
+P101       XH2.54-2P             2185mil       2460mil       2185mil       2460mil       2135mil       2460mil  T        360.00 XH2.54-2P      
+U101       SOT-23-5              2465mil       2680mil       2465mil       2680mil   2409.882mil   2717.402mil  T        180.00 RS3236-3.0YF5  
+D410       SOD-323               2120mil        115mil       2120mil        115mil       2120mil     68.543mil  T        270.00 TVS            
+D411       SOD-323               2045mil        220mil       2045mil        220mil       2045mil    173.543mil  T        270.00 TVS            
+D412       SOD-323               2120mil        325mil       2120mil        325mil       2120mil    371.457mil  T         90.00 TVS            
+F400       0603R                 2525mil         95mil       2525mil         95mil       2525mil    125.315mil  T        270.00 自恢复保险200mA
+F401       0603R                 2525mil        225mil       2525mil        225mil       2525mil    194.685mil  T         90.00 自恢复保险200mA
+R410       0603R                 2970mil        285mil       2970mil        285mil   2939.685mil        285mil  T        360.00 120Ω          
+R411       0603R                 2455mil         95mil       2455mil         95mil       2455mil    125.315mil  T        270.00 100Ω          
+R412       0603R                 2455mil        225mil       2455mil        225mil       2455mil    194.685mil  T         90.00 100Ω          
+U403       SOIC-8_150mil         2970mil        470mil       2970mil        470mil       3045mil    564.488mil  T        180.00 SP3485EN-L/TR  
+P201       HDR1X3                2955mil       1585mil       2955mil       1485mil       2955mil       1485mil  T         90.00 Header 3       
+R204       0603R                 2845mil       1515mil       2845mil       1515mil       2845mil   1484.685mil  T         90.00 100K           
+R203       0603R                 2845mil       1645mil       2845mil       1645mil       2845mil   1614.685mil  T         90.00 100Ω          
+R413       0603R                 3045mil        150mil       3045mil        150mil       3045mil    180.315mil  T        270.00 4.7K           
+R414       0603R                 2785mil        360mil       2785mil        360mil       2785mil    390.315mil  T        270.00 4.7K           
+R102       0603R                 2455mil       2195mil       2455mil       2195mil       2455mil   2164.685mil  T         90.00 20K            
+R101       0603R                 2385mil       2195mil       2385mil       2195mil       2385mil   2164.685mil  T         90.00 10K            
+
