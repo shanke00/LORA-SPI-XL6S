@@ -8,8 +8,8 @@
 #define IIC_SDI_GPIO        0
 #define IIC_SDI_PIN         2
 
-//#define CS_GPIO             3
-//#define CS_PIN              6
+#define CS_GPIO             3
+#define CS_PIN              4
 
 #define SDO_GPIO            0
 #define SDO_PIN             1
@@ -51,11 +51,11 @@ void spi_gpio_init(void)
 {
 	Gpio_InitIOExt(IIC_SCK_GPIO, IIC_SCK_PIN, GpioDirOut, FALSE, FALSE, FALSE, FALSE);
 	Gpio_InitIOExt(IIC_SDI_GPIO, IIC_SDI_PIN, GpioDirOut, FALSE, FALSE, FALSE, FALSE);
-//	Gpio_InitIOExt(CS_GPIO, CS_PIN, GpioDirOut, FALSE, FALSE, FALSE, FALSE);
+	Gpio_InitIOExt(CS_GPIO, CS_PIN, GpioDirOut, FALSE, FALSE, FALSE, FALSE);
 //	Gpio_InitIOExt(REDAY_GPIO, REDAY_PIN, GpioDirIn, FALSE, FALSE, FALSE, FALSE);
 	Gpio_InitIOExt(SDO_GPIO, SDO_PIN, GpioDirIn, FALSE, FALSE, FALSE, FALSE);
     
-//	CS_H;
+	CS_H;
 	SCL_L;
     
 }
@@ -81,7 +81,8 @@ void ad_chip_power_off(void)
 uint8_t SPI_ReadWrite(uint8_t wdata)
 {
 	uint8_t i = 0;
-    uint16_t read = 0;                      
+    uint16_t read = 0;
+	
 
 	for(i = 0; i < 8; i++)
 	{
@@ -110,32 +111,40 @@ uint8_t SPI_ReadWrite(uint8_t wdata)
 }
 
 
-uint16_t ADS1118_Send_Data(uint8_t MSB,uint8_t LSB)
+uint32_t ADS1118_RW_Reg(uint16_t config)
 {
-	uint16_t Data;
-	uint8_t MSB_Byte,LSB_Byte;
-	MSB_Byte = SPI_ReadWrite(MSB);
-	LSB_Byte = SPI_ReadWrite(LSB);
-	Data = MSB_Byte << 8 | LSB_Byte;
-	return Data;
-}
-
-
-void ADS1118_init(void)
-{
-	ADS1118_Send_Data(0x02,0x4B);
-	ADS1118_Send_Data(0x02,0x4B);
-}
-
-
-uint16_t ADS1118_Read_Data(uint8_t MSB,uint8_t LSB,uint16_t *config)
-{
-	uint16_t ads_data;
-	ads_data = ADS1118_Send_Data(MSB,LSB);
-	*config = ADS1118_Send_Data(MSB,LSB);
+	uint8_t data1,data2,data3,data4;
+	uint32_t data;
 	
-	return ads_data;
+	config_byte = 0;
+
+	CS_L;
+	delay_us(5);
+	data1 = SPI_ReadWrite((uint8_t)(config >> 8));
+	data2 = SPI_ReadWrite((uint8_t)config);
+	data3 = SPI_ReadWrite((uint8_t)(config >> 8));
+	data4 = SPI_ReadWrite((uint8_t)config);
+	data = (data1 << 24) + (data2 << 16) + (data3 << 8) + data4;
+	config_byte = data;
+	
+	while(SDO_STAT);
+
+	data1 = SPI_ReadWrite((uint8_t)(config >> 8));
+	data2 = SPI_ReadWrite((uint8_t)config);
+	data3 = SPI_ReadWrite((uint8_t)(config >> 8));
+	data4 = SPI_ReadWrite((uint8_t)config);
+	data = (data1 << 24) + (data2 << 16) + (data3 << 8) + data4;	
+	
+	delay_us(5);
+	CS_H;
+	
+	
+
+	
+	return data;
+
 }
+
 
 
 

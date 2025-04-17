@@ -27,16 +27,16 @@ I (..\Bsp\bsp_systick.h)(0x659369F9)
 I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
 I (..\Bsp\bsp_adc.h)(0x623AFBF7)
 I (..\Bsp\bsp_spi.h)(0x65D6F62D)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (..\Radio\radio.h)(0x604C860C)
 I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x57F606B8)
 I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
-I (..\Usr\app_main_process.h)(0x623AFC47)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
 F (..\Usr\includes.h)(0x66F24D78)()
-F (..\Usr\app_main_process.c)(0x67ECE2E3)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\app_main_process.o --omf_browse .\release\app_main_process.crf --depend .\release\app_main_process.d)
-I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Usr\app_main_process.c)(0x67F9B8E1)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\app_main_process.o --omf_browse .\release\app_main_process.crf --depend .\release\app_main_process.d)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
 I (..\Usr\includes.h)(0x66F24D78)
 I (..\Std_Library\inc\ddl.h)(0x623AFC38)
 I (..\Std_Library\base_types.h)(0x623AFC34)
@@ -64,7 +64,7 @@ I (..\Bsp\bsp_systick.h)(0x659369F9)
 I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
 I (..\Bsp\bsp_adc.h)(0x623AFBF7)
 I (..\Bsp\bsp_spi.h)(0x65D6F62D)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (..\Radio\radio.h)(0x604C860C)
 I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x57F606B8)
@@ -98,13 +98,13 @@ I (..\Std_Library\inc\spi.h)(0x623AFC3C)
 I (..\Bsp\bsp_systick.h)(0x659369F9)
 I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
 I (..\Bsp\bsp_spi.h)(0x65D6F62D)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (..\Radio\radio.h)(0x604C860C)
 I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x57F606B8)
 I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
-I (..\Usr\app_main_process.h)(0x623AFC47)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
 F (..\Bsp\bsp_systick.c)(0x65936B5A)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\bsp_systick.o --omf_browse .\release\bsp_systick.crf --depend .\release\bsp_systick.d)
 I (..\Bsp\bsp_systick.h)(0x659369F9)
 I (..\Usr\includes.h)(0x66F24D78)
@@ -133,13 +133,13 @@ I (..\Std_Library\inc\spi.h)(0x623AFC3C)
 I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
 I (..\Bsp\bsp_adc.h)(0x623AFBF7)
 I (..\Bsp\bsp_spi.h)(0x65D6F62D)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (..\Radio\radio.h)(0x604C860C)
 I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x57F606B8)
 I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
-I (..\Usr\app_main_process.h)(0x623AFC47)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
 F (..\Bsp\bsp_rtc.c)(0x623AFBF9)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\bsp_rtc.o --omf_browse .\release\bsp_rtc.crf --depend .\release\bsp_rtc.d)
 I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
 I (..\Usr\includes.h)(0x66F24D78)
@@ -168,13 +168,13 @@ I (..\Std_Library\inc\spi.h)(0x623AFC3C)
 I (..\Bsp\bsp_systick.h)(0x659369F9)
 I (..\Bsp\bsp_adc.h)(0x623AFBF7)
 I (..\Bsp\bsp_spi.h)(0x65D6F62D)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (..\Radio\radio.h)(0x604C860C)
 I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x57F606B8)
 I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
-I (..\Usr\app_main_process.h)(0x623AFC47)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
 F (..\Bsp\bsp_spi.c)(0x6788BBAA)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\bsp_spi.o --omf_browse .\release\bsp_spi.crf --depend .\release\bsp_spi.d)
 I (..\Bsp\bsp_spi.h)(0x65D6F62D)
 I (..\Usr\includes.h)(0x66F24D78)
@@ -203,15 +203,15 @@ I (..\Std_Library\inc\spi.h)(0x623AFC3C)
 I (..\Bsp\bsp_systick.h)(0x659369F9)
 I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
 I (..\Bsp\bsp_adc.h)(0x623AFBF7)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (..\Radio\radio.h)(0x604C860C)
 I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x57F606B8)
 I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
-I (..\Usr\app_main_process.h)(0x623AFC47)
-F (..\Bsp\bsp_iic_device.c)(0x67ECE145)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\bsp_iic_device.o --omf_browse .\release\bsp_iic_device.crf --depend .\release\bsp_iic_device.d)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
+F (..\Bsp\bsp_iic_device.c)(0x67F9BA49)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\bsp_iic_device.o --omf_browse .\release\bsp_iic_device.crf --depend .\release\bsp_iic_device.d)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Usr\includes.h)(0x66F24D78)
 I (..\Std_Library\inc\ddl.h)(0x623AFC38)
 I (..\Std_Library\base_types.h)(0x623AFC34)
@@ -244,7 +244,7 @@ I (..\Radio\radio.h)(0x604C860C)
 I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x57F606B8)
 I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
-I (..\Usr\app_main_process.h)(0x623AFC47)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
 F (..\Radio\bsp_crc.c)(0x65693619)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\bsp_crc.o --omf_browse .\release\bsp_crc.crf --depend .\release\bsp_crc.d)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x57F606B8)
@@ -278,12 +278,12 @@ I (..\Bsp\bsp_systick.h)(0x659369F9)
 I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
 I (..\Bsp\bsp_adc.h)(0x623AFBF7)
 I (..\Bsp\bsp_spi.h)(0x65D6F62D)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (..\Radio\radio.h)(0x604C860C)
 I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
-I (..\Usr\app_main_process.h)(0x623AFC47)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
 F (..\Radio\sx126x.c)(0x6569324A)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\sx126x.o --omf_browse .\release\sx126x.crf --depend .\release\sx126x.d)
 I (C:\Keil_v5\ARM\ARMCC\include\math.h)(0x57F606B6)
 I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x57F606B8)
@@ -313,13 +313,13 @@ I (..\Bsp\bsp_systick.h)(0x659369F9)
 I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
 I (..\Bsp\bsp_adc.h)(0x623AFBF7)
 I (..\Bsp\bsp_spi.h)(0x65D6F62D)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (..\Radio\radio.h)(0x604C860C)
 I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x57F606B8)
 I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
-I (..\Usr\app_main_process.h)(0x623AFC47)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
 F (..\Radio\sx126x-board.c)(0x659624B6)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\sx126x-board.o --omf_browse .\release\sx126x-board.crf --depend .\release\sx126x-board.d)
 I (..\Usr\includes.h)(0x66F24D78)
 I (..\Std_Library\inc\ddl.h)(0x623AFC38)
@@ -348,13 +348,13 @@ I (..\Bsp\bsp_systick.h)(0x659369F9)
 I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
 I (..\Bsp\bsp_adc.h)(0x623AFBF7)
 I (..\Bsp\bsp_spi.h)(0x65D6F62D)
-I (..\Bsp\bsp_iic_device.h)(0x67ECE1A4)
+I (..\Bsp\bsp_iic_device.h)(0x67F8C0D7)
 I (..\Radio\bsp_crc.h)(0x6569365F)
 I (..\Radio\radio.h)(0x604C860C)
 I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x57F606B8)
 I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
-I (..\Usr\app_main_process.h)(0x623AFC47)
+I (..\Usr\app_main_process.h)(0x67F9B8D8)
 F (..\Std_Library\src\adc.c)(0x623AFC3E)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\adc.o --omf_browse .\release\adc.crf --depend .\release\adc.d)
 I (..\Std_Library\inc\adc.h)(0x623AFC36)
 I (..\Std_Library\inc\ddl.h)(0x623AFC38)

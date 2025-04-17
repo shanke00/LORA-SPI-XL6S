@@ -6,8 +6,7 @@
 
 
 void spi_gpio_init(void);
-void ADS1118_init(void);
-uint16_t ADS1118_Read_Data(uint8_t MSB,uint8_t LSB,uint16_t *config);
+uint32_t ADS1118_RW_Reg(uint16_t config);
 
 
 void ad_chip_Power_init(void);

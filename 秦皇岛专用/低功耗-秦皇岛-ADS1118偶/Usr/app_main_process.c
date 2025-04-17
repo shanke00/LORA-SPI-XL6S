@@ -10,7 +10,7 @@ int16_t samp_datas[7] = {0};          /*0=温度  1湿度  2PTC   3NTC   4光照度   5
 int16_t samp_datas_old[7] = {0};          /*0=温度  1湿度  2PTC   3NTC   4光照度   5KTC温度  6PTC校準數據-----旧数值*/ 
 
 uint16_t slave_id = 0;
-uint16_t config_byte;
+uint32_t config_byte;
 
 _ntc ntc_temp; //NTC温度值变量
 
@@ -473,9 +473,9 @@ void app_main_handler(void)
 		break;
 		
 		case 6:
-			ADS1118_init();
-		    samp_datas[0] = ADS1118_Read_Data(0x02,0x48,&config_byte);		
-			
+	
+			ADS1118_RW_Reg(0x024B);
+		
 			if(ABS(samp_datas[2],samp_datas_old[2]) > 10)  /*1度  变化引起上报*/ 
 			{
 				wakeup_times = 0;              /*推迟4h强制上报数据*/

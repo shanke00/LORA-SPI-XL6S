@@ -18,6 +18,7 @@ extern _ntc ntc_temp;
 extern uint8_t lora_module_init_flag;
 extern uint16_t slave_id;
 extern int16_t samp_datas[7];
+extern uint32_t config_byte;
 
 
 void app_main_handler(void);
