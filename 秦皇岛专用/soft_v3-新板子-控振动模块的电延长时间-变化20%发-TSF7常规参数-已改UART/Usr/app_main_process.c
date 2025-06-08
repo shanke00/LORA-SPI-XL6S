@@ -401,7 +401,7 @@ void app_main_handler(void)
             {
                 adc_sample_done = 0;
                 
-                if((ABS(samp_datas[1],samp_datas_old[1]) > 3))       /*X轴*/ 
+                if((ABS(samp_datas[1],samp_datas_old[1]) > 5))       /*X轴*/ 
                 {
 					if(samp_datas_old[1] != 0)  //保证分母不为0
 					{
@@ -427,7 +427,7 @@ void app_main_handler(void)
 						break;
 					}
                 } 
-                if((ABS(samp_datas[2],samp_datas_old[2]) > 3))  /*Y轴*/ 
+                if((ABS(samp_datas[2],samp_datas_old[2]) > 5))  /*Y轴*/ 
                 {
 					if(samp_datas_old[2] != 0)  //保证分母不为0
 					{
@@ -453,7 +453,7 @@ void app_main_handler(void)
 						break;
 					}					
                 }
-                if((ABS(samp_datas[3],samp_datas_old[3]) > 3))  /*Z轴*/ 
+                if((ABS(samp_datas[3],samp_datas_old[3]) > 5))  /*Z轴*/ 
                 {
 
 					if(samp_datas_old[3] != 0)  //保证分母不为0

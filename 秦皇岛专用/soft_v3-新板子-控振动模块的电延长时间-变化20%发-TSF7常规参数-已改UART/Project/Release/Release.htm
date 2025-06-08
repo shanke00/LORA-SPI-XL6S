@@ -3,7 +3,7 @@
 <title>Static Call Graph - [.\Release\Release.axf]</title></head>
 <body><HR>
 <H1>Static Call Graph for image .\Release\Release.axf</H1><HR>
-<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060422: Last Updated: Thu Apr 10 13:27:03 2025
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060422: Last Updated: Thu May 29 19:07:55 2025
 <BR><P>
 <H3>Maximum Stack Usage =        232 bytes + Unknown(Functions without stacksize, Cycles, Untraceable Function Pointers)</H3><H3>
 Call chain for Maximum Stack Depth:</H3>
@@ -73,8 +73,8 @@ Function Pointers
 Global Symbols
 </H3>
 <P><STRONG><a name="[2d]"></a>__main</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, __main.o(!!!main))
-<BR><BR>[Calls]<UL><LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__rt_entry
-<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
+<BR><BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
+<LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__rt_entry
 </UL>
 
 <P><STRONG><a name="[2e]"></a>__scatterload</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, __scatter.o(!!!scatter))
@@ -162,8 +162,8 @@ Global Symbols
 <P><STRONG><a name="[e7]"></a>__rt_lib_shutdown_user_alloc_1</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C))
 
 <P><STRONG><a name="[2f]"></a>__rt_entry</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, __rtentry.o(.ARM.Collect$$rtentry$$00000000))
-<BR><BR>[Called By]<UL><LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__main
-<LI><a href="#[30]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload_rt2
+<BR><BR>[Called By]<UL><LI><a href="#[30]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload_rt2
+<LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__main
 </UL>
 
 <P><STRONG><a name="[e8]"></a>__rt_entry_presh_1</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, __rtentry2.o(.ARM.Collect$$rtentry$$00000002))
@@ -691,13 +691,13 @@ Global Symbols
 </UL>
 <BR>[Calls]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_SetAnalog
 </UL>
-<BR>[Called By]<UL><LI><a href="#[ae]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;bsp_adc_init
+<BR>[Called By]<UL><LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_gpio_init
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_sda_in
+<LI><a href="#[ae]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;bsp_adc_init
 <LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ad_chip_Power_init
 <LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LORA_Power_init
 <LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;unused_gpio_init
 <LI><a href="#[b2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;bsp_uart0_init
-<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_gpio_init
-<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_sda_in
 </UL>
 
 <P><STRONG><a name="[67]"></a>Gpio_SetAnalog</STRONG> (Thumb, 36 bytes, Stack size 4 bytes, gpio.o(i.Gpio_SetAnalog))
@@ -710,17 +710,17 @@ Global Symbols
 <P><STRONG><a name="[7c]"></a>Gpio_SetIO</STRONG> (Thumb, 46 bytes, Stack size 4 bytes, gpio.o(i.Gpio_SetIO))
 <BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = Gpio_SetIO
 </UL>
-<BR>[Called By]<UL><LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lora_module_power_off
+<BR>[Called By]<UL><LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_wait_ack
+<LI><a href="#[53]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_stop
+<LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_start
+<LI><a href="#[51]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_sent_byte
+<LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lora_module_power_off
 <LI><a href="#[9e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ad_chip_power_on
 <LI><a href="#[9d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ad_chip_power_off
 <LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ad_chip_Power_init
 <LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LORA_Power_init
 <LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;unused_gpio_init
 <LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;app_main_handler
-<LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_wait_ack
-<LI><a href="#[53]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_stop
-<LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_start
-<LI><a href="#[51]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_sent_byte
 </UL>
 
 <P><STRONG><a name="[68]"></a>HDEE_Ini</STRONG> (Thumb, 56 bytes, Stack size 40 bytes, hdee5.o(i.HDEE_Ini))
@@ -971,12 +971,12 @@ Global Symbols
 <P><STRONG><a name="[86]"></a>Rtc_Init</STRONG> (Thumb, 126 bytes, Stack size 16 bytes, rtc.o(i.Rtc_Init))
 <BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = Rtc_Init &rArr; Rtc_WriteDateTime &rArr; Rtc_CheckDateTimeFormat
 </UL>
-<BR>[Calls]<UL><LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rtc_WriteDateTime
+<BR>[Calls]<UL><LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnableNvic
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rtc_WriteDateTime
 <LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rtc_SetCyc
 <LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rtc_SetAmPm
 <LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rtc_SelClk
 <LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RtcGetInternDataCb
-<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnableNvic
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;bsp_rtc_init
 </UL>
@@ -1084,8 +1084,8 @@ Global Symbols
 <P><STRONG><a name="[9b]"></a>Uart_SetBaudRate</STRONG> (Thumb, 90 bytes, Stack size 16 bytes, uart.o(i.Uart_SetBaudRate))
 <BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = Uart_SetBaudRate &rArr; UartGetInternDataPtr
 </UL>
-<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uidivmod
-<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UartGetInternDataPtr
+<BR>[Calls]<UL><LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UartGetInternDataPtr
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uidivmod
 </UL>
 <BR>[Called By]<UL><LI><a href="#[b2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;bsp_uart0_init
 </UL>
@@ -1413,9 +1413,9 @@ Local Symbols
 <P><STRONG><a name="[51]"></a>iic_sent_byte</STRONG> (Thumb, 102 bytes, Stack size 16 bytes, bsp_iic_device.o(i.iic_sent_byte))
 <BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = iic_sent_byte &rArr; iic_gpio_init &rArr; Gpio_InitIOExt &rArr; Gpio_SetAnalog
 </UL>
-<BR>[Calls]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_SetIO
-<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_gpio_init
+<BR>[Calls]<UL><LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_gpio_init
 <LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;delay_us
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_SetIO
 </UL>
 <BR>[Called By]<UL><LI><a href="#[4f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BH1750_WriteCmd
 </UL>
@@ -1423,9 +1423,9 @@ Local Symbols
 <P><STRONG><a name="[50]"></a>iic_start</STRONG> (Thumb, 60 bytes, Stack size 8 bytes, bsp_iic_device.o(i.iic_start))
 <BR><BR>[Stack]<UL><LI>Max Depth = 72<LI>Call Chain = iic_start &rArr; iic_gpio_init &rArr; Gpio_InitIOExt &rArr; Gpio_SetAnalog
 </UL>
-<BR>[Calls]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_SetIO
-<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_gpio_init
+<BR>[Calls]<UL><LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_gpio_init
 <LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;delay_us
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_SetIO
 </UL>
 <BR>[Called By]<UL><LI><a href="#[4f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BH1750_WriteCmd
 </UL>
@@ -1433,9 +1433,9 @@ Local Symbols
 <P><STRONG><a name="[53]"></a>iic_stop</STRONG> (Thumb, 60 bytes, Stack size 8 bytes, bsp_iic_device.o(i.iic_stop))
 <BR><BR>[Stack]<UL><LI>Max Depth = 72<LI>Call Chain = iic_stop &rArr; iic_gpio_init &rArr; Gpio_InitIOExt &rArr; Gpio_SetAnalog
 </UL>
-<BR>[Calls]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_SetIO
-<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_gpio_init
+<BR>[Calls]<UL><LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_gpio_init
 <LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;delay_us
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_SetIO
 </UL>
 <BR>[Called By]<UL><LI><a href="#[4f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BH1750_WriteCmd
 </UL>
@@ -1443,11 +1443,11 @@ Local Symbols
 <P><STRONG><a name="[52]"></a>iic_wait_ack</STRONG> (Thumb, 80 bytes, Stack size 8 bytes, bsp_iic_device.o(i.iic_wait_ack))
 <BR><BR>[Stack]<UL><LI>Max Depth = 72<LI>Call Chain = iic_wait_ack &rArr; iic_gpio_init &rArr; Gpio_InitIOExt &rArr; Gpio_SetAnalog
 </UL>
-<BR>[Calls]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_SetIO
-<LI><a href="#[c8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_GetIO
+<BR>[Calls]<UL><LI><a href="#[c8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_GetIO
 <LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_gpio_init
 <LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;iic_sda_in
 <LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;delay_us
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Gpio_SetIO
 </UL>
 <BR>[Called By]<UL><LI><a href="#[4f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BH1750_WriteCmd
 </UL>

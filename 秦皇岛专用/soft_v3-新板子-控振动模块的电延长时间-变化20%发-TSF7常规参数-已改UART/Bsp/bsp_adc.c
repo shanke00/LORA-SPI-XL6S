@@ -105,7 +105,7 @@ void ADC_IRQHandler(void)
     zhendong = mv*0.02;                        /*0-2500mv 对应 0-50mm/s     X*/
 	zhendong = zhendong*10;
 	samp_datas[1] = (uint16_t)zhendong;    
-	if(samp_datas[1] < 3)
+	if(samp_datas[1] < 5)
 	{
 		samp_datas[1] = 0;
 	}
@@ -115,7 +115,7 @@ void ADC_IRQHandler(void)
     zhendong = mv*0.02;                        /*0-2500mv 对应 0-50mm/s    Y*/
 	zhendong = zhendong*10;
 	samp_datas[2] = (uint16_t)zhendong;    
-	if(samp_datas[2] < 3)
+	if(samp_datas[2] < 5)
 	{
 		samp_datas[2] = 0;
 	}
@@ -124,7 +124,7 @@ void ADC_IRQHandler(void)
     zhendong = mv*0.02;                        /*0-2500mv 对应 0-50mm/s    Z*/
 	zhendong = zhendong*10;
 	samp_datas[3] = (uint16_t)zhendong;    
-	if(samp_datas[3] < 3)
+	if(samp_datas[3] < 5)
 	{
 		samp_datas[3] = 0;
 	}
