@@ -1,0 +1,59 @@
+T1F14 000:043.103   SEGGER J-Link V7.50a Log File
+T1F14 000:043.240   DLL Compiled: Jul  8 2021 18:16:52
+T1F14 000:043.251   Logging started @ 2025-09-27 07:52
+T1F14 000:043.260 - 43.265ms
+T1F14 000:043.274 JLINK_SetWarnOutHandler(...)
+T1F14 000:043.285 - 0.014ms
+T1F14 000:043.295 JLINK_OpenEx(...)
+T1F14 000:045.124   Firmware: J-Link V9 compiled Dec  8 2023 20:16:22
+T1F14 000:045.664   Firmware: J-Link V9 compiled Dec  8 2023 20:16:22
+T1F14 000:045.809   Decompressing FW timestamp took 125 us
+T1F14 000:054.639   Hardware: V9.70
+T1F14 000:054.673   S/N: 602713218
+T1F14 000:054.683   OEM: SEGGER
+T1F14 000:054.693   Feature(s): GDB, RDI, FlashBP, FlashDL, JFlash
+T1F14 000:056.499   TELNET listener socket opened on port 19021
+T1F14 000:056.624   WEBSRV Starting webserver
+T1F14 000:056.749   WEBSRV Webserver running on local port 19080
+T1F14 000:056.761 - 13.468ms returns "O.K."
+T1F14 000:056.777 JLINK_SetErrorOutHandler(...)
+T1F14 000:056.783 - 0.010ms
+T1F14 000:056.803 JLINK_ExecCommand("ProjectFile = "E:\Projects\LORA_DATA_Sys\LORA-SPI-XL6\LORA-SPI-XL6S\金字招牌专用\main-soft-ST_DISPTV-带显示网关显示电量\Project\JLinkSettings.ini"", ...). 
+T1F14 000:064.119   Ref file found at: C:\Keil_v5\ARM\Segger\JLinkDevices.ref
+T1F14 000:064.217   XML referenced by ref file: C:\Program Files\SEGGER\JLink\JLinkDevices.xml
+T1F14 000:064.662   C:\Program Files\SEGGER\JLink\JLinkDevices.xml evaluated successfully.
+T1F14 000:087.772 - 30.981ms returns 0x00
+T1F14 000:088.821 JLINK_ExecCommand("Device = STM32F103RC", ...). 
+T1F14 000:092.382   Device "STM32F103RC" selected.
+T1F14 000:092.806 - 3.972ms returns 0x00
+T1F14 000:092.821 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T1F14 000:092.830 - 0.004ms returns 0x01
+T1F14 000:092.839 JLINK_GetHardwareVersion()
+T1F14 000:092.846 - 0.009ms returns 97000
+T1F14 000:092.853 JLINK_GetDLLVersion()
+T1F14 000:092.864 - 0.013ms returns 75001
+T1F14 000:092.871 JLINK_GetOEMString(...)
+T1F14 000:092.879 JLINK_GetFirmwareString(...)
+T1F14 000:092.886 - 0.010ms
+T1F14 000:095.169 JLINK_GetDLLVersion()
+T1F14 000:095.189 - 0.023ms returns 75001
+T1F14 000:095.197 JLINK_GetCompileDateTime()
+T1F14 000:095.203 - 0.009ms
+T1F14 000:095.879 JLINK_GetFirmwareString(...)
+T1F14 000:095.893 - 0.016ms
+T1F14 000:096.585 JLINK_GetHardwareVersion()
+T1F14 000:096.598 - 0.016ms returns 97000
+T1F14 000:097.260 JLINK_GetSN()
+T1F14 000:097.272 - 0.015ms returns 602713218
+T1F14 000:097.944 JLINK_GetOEMString(...)
+T1F14 000:099.255 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T1F14 000:100.899 - 1.661ms returns 0x00
+T1F14 000:100.924 JLINK_HasError()
+T1F14 000:100.939 JLINK_SetSpeed(5000)
+T1F14 000:101.297 - 0.372ms
+T1F14 000:101.319 JLINK_GetId()
+T1F14 000:101.725 - 0.420ms returns 0x00000000
+T1F14 001:924.506 JLINK_Close()
+T1F14 001:934.646 - 10.182ms
+T1F14 001:934.693   
+T1F14 001:934.702   Closed

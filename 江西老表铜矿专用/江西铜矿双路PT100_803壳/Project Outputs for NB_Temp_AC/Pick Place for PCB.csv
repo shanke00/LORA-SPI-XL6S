@@ -1,0 +1,47 @@
+Altium Designer Pick and Place Locations
+E:\Projects\LORA_DATA_Sys\LORA-SPI-XL6\LORA-SPI-XL6S\ÇØ»Êµº×¨ÓÃ\½­Î÷Í­¿óË«Â·PT100_803¿Ç\Project Outputs for NB_Temp_AC\Pick Place for PCB.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       09/09/25
+Time:       13:01
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mm
+
+"Designator","Comment","Layer","Footprint","Center-X(mm)","Center-Y(mm)","Rotation","Description"
+"R4","430¦¸  0.1%","TopLayer","AXIAL-0.4","5.5880","51.9430","270","Resistor"
+"R8","0¦¸","TopLayer","0603R","38.8620","19.3040","90","Resistor"
+"R7","0¦¸","TopLayer","0603R","36.3220","19.3040","90","Resistor"
+"U1","LORA_M-XL6","TopLayer","M-XL6/8","43.3252","8.2550","0",""
+"T1","IPEX","TopLayer","IPEX","59.0955","10.9220","270",""
+"C11","0.1uF","TopLayer","0603C","55.4990","3.1750","270","Ceramic Capacitor,0603"
+"C10","4.7uF/16V","TopLayer","0603C","53.7210","3.1750","90","Ceramic Capacitor,0603"
+"U5","MAX31865","TopLayer","QFN-20_L5.0","10.0330","10.7950","0",""
+"R6","430¦¸  0.1%","TopLayer","AXIAL-0.4","9.1440","4.0640","0","Resistor"
+"P3","Header 3","TopLayer","WJ2EDGV-5.08-3P","25.5270","5.5880","0","Header, 3-Pin"
+"C2","0.1uF","TopLayer","0603C","4.8260","10.7950","270","Ceramic Capacitor,0603"
+"C1","0.1uF","TopLayer","0603C","3.0480","10.7950","270","Ceramic Capacitor,0603"
+"U3","HC32L110_TSSOP20","TopLayer","TSSOP20","37.0840","47.6250","270",""
+"U2","MAX31865","TopLayer","QFN-20_L5.0","13.5890","54.3560","270",""
+"R5","1M","TopLayer","0603R","31.4960","41.9100","90","ÌùÆ¬µç×è0603"
+"R3","1M","TopLayer","0603R","23.7490","41.9100","270","ÌùÆ¬µç×è0603"
+"Q4","S8050","TopLayer","SOT-23","27.1780","41.9100","0",""
+"Q3","AO3401","TopLayer","SOT-23","19.8920","41.9100","0","P-Channel MOSFET"
+"P4","Header 3","TopLayer","WJ2EDGV-5.08-3P","39.6240","31.3690","90","Header, 3-Pin"
+"C4","0.1uF","TopLayer","0603C","15.4940","41.9100","0","Ceramic Capacitor,0603"
+"C3","0.1uF","TopLayer","0603C","15.4940","40.1320","0","Ceramic Capacitor,0603"
+"R2","1M","TopLayer","0603R","69.7230","3.1750","90","ÌùÆ¬µç×è0603"
+"R1","1M","TopLayer","0603R","62.9920","3.1750","270","ÌùÆ¬µç×è0603"
+"Q2","S8050","TopLayer","SOT-23","66.4210","3.1750","0",""
+"Q1","AO3401","TopLayer","SOT-23","59.5630","3.1750","0","P-Channel MOSFET"
+"U4","AC-DC-Module","TopLayer","SANMIN_PLB03A","77.7165","52.0700","180",""
+"R9","10K","TopLayer","0603R","24.0030","54.9910","180","Resistor"
+"P2","XH2.54-2P","TopLayer","XH2.54-2P","52.8320","54.6100","90","Header, 2-Pin"
+"P1","Header 6","TopLayer","HDR1X6","36.8300","55.8800","0","Header, 6-Pin"
+"C9","0.1uF","TopLayer","0603C","24.0030","53.2130","180","Ceramic Capacitor,0603"
+"C8","0.1uF","TopLayer","0603C","24.0030","47.1170","180","Ceramic Capacitor,0603"
+"C7","0.1uF","TopLayer","0603C","24.0030","45.3390","180","Ceramic Capacitor,0603"
+"C6","4.7uF/16V","TopLayer","0603C","24.0030","50.6730","180","Ceramic Capacitor,0603"
+"C5","0.1uF","TopLayer","0603C","24.0030","48.8950","0","Ceramic Capacitor,0603"

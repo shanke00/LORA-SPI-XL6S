@@ -401,58 +401,68 @@ void app_main_handler(void)
             {
                 adc_sample_done = 0;
                 
-                if((ABS(samp_datas[1],samp_datas_old[1]) > 5))       /*X轴*/ 
-                {
-					if(samp_datas_old[1] != 0)  //保证分母不为0
-					{
-						ktc_fluc = ((float)ABS(samp_datas[1],samp_datas_old[1])/(float)samp_datas_old[1]); 
-					}
-					else if(samp_datas[1] != 0) //保证分母不为0
-					{
-						ktc_fluc = ((float)ABS(samp_datas[1],samp_datas_old[1])/(float)samp_datas[1]); 
-					}
-					
-					ktc_fluc = __fabs(ktc_fluc);  //浮点数的绝对值
-					
-					if(ktc_fluc >= 0.2)
-					{
-						wakeup_times = 0;              /*推迟强制上报数据*/
-						
-						samp_datas_old[1] = samp_datas[1];
-						samp_datas_old[2] = samp_datas[2];
-						samp_datas_old[3] = samp_datas[3];
-						
-						step += 1;
+//                if((ABS(samp_datas[1],samp_datas_old[1]) > 5))       /*X轴*/ 
+//                {
+//					if(samp_datas_old[1] != 0)  //保证分母不为0
+//					{
+//						ktc_fluc = ((float)ABS(samp_datas[1],samp_datas_old[1])/(float)samp_datas_old[1]); 
+//					}
+//					else if(samp_datas[1] != 0) //保证分母不为0
+//					{
+//						ktc_fluc = ((float)ABS(samp_datas[1],samp_datas_old[1])/(float)samp_datas[1]); 
+//					}
+//					
+//					ktc_fluc = __fabs(ktc_fluc);  //浮点数的绝对值
+//					
+//					if(ktc_fluc >= 0.2)
+//					{
+//						wakeup_times = 0;              /*推迟强制上报数据*/
+//						
+//						samp_datas_old[1] = samp_datas[1];
+//						samp_datas_old[2] = samp_datas[2];
+//						samp_datas_old[3] = samp_datas[3];
+//						
+//						step += 1;
 
-						break;
-					}
-                } 
-                if((ABS(samp_datas[2],samp_datas_old[2]) > 5))  /*Y轴*/ 
-                {
-					if(samp_datas_old[2] != 0)  //保证分母不为0
-					{
-						ktc_fluc = ((float)ABS(samp_datas[2],samp_datas_old[2])/(float)samp_datas_old[2]); 
-					}
-					else if(samp_datas[2] != 0) //保证分母不为0
-					{
-						ktc_fluc = ((float)ABS(samp_datas[2],samp_datas_old[2])/(float)samp_datas[2]); 
-					}
-					
-					ktc_fluc = __fabs(ktc_fluc);  //取浮点的绝对值
-					
-					if(ktc_fluc >= 0.2)
-					{
-						wakeup_times = 0;              /*推迟强制上报数据*/
-						
-						samp_datas_old[1] = samp_datas[1];
-						samp_datas_old[2] = samp_datas[2];
-						samp_datas_old[3] = samp_datas[3];
-						
-						step += 1;
+//						break;
+//					}
+//					else
+//					{
+//						Rtc_EnableFunc(RtcCount);
+//						step = 5;                      /*继续休眠*/					
+//					}
+//                } 
+//                if((ABS(samp_datas[2],samp_datas_old[2]) > 5))  /*Y轴*/ 
+//                {
+//					if(samp_datas_old[2] != 0)  //保证分母不为0
+//					{
+//						ktc_fluc = ((float)ABS(samp_datas[2],samp_datas_old[2])/(float)samp_datas_old[2]); 
+//					}
+//					else if(samp_datas[2] != 0) //保证分母不为0
+//					{
+//						ktc_fluc = ((float)ABS(samp_datas[2],samp_datas_old[2])/(float)samp_datas[2]); 
+//					}
+//					
+//					ktc_fluc = __fabs(ktc_fluc);  //取浮点的绝对值
+//					
+//					if(ktc_fluc >= 0.2)
+//					{
+//						wakeup_times = 0;              /*推迟强制上报数据*/
+//						
+//						samp_datas_old[1] = samp_datas[1];
+//						samp_datas_old[2] = samp_datas[2];
+//						samp_datas_old[3] = samp_datas[3];
+//						
+//						step += 1;
 
-						break;
-					}					
-                }
+//						break;
+//					}
+//					else
+//					{
+//						Rtc_EnableFunc(RtcCount);
+//						step = 5;                      /*继续休眠*/					
+//					}					
+//                }
                 if((ABS(samp_datas[3],samp_datas_old[3]) > 5))  /*Z轴*/ 
                 {
 
@@ -478,9 +488,14 @@ void app_main_handler(void)
 						step += 1;
 
 						break;
-					}				
+					}	
+					else
+					{
+						Rtc_EnableFunc(RtcCount);
+						step = 5;                      /*继续休眠*/					
+					}					
                 }				
-                else if(wakeup_times >= 90)     /*90*20s = 1800s 30min 强制上报时间到了*/
+                else if(wakeup_times >= 70)     /*90*20s = 1800s 30min 强制上报时间到了*/
                 {
                     samp_datas_old[1] = samp_datas[1];
 					samp_datas_old[2] = samp_datas[2];

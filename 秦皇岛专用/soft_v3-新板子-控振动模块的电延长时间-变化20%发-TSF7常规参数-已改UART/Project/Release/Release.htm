@@ -3,9 +3,9 @@
 <title>Static Call Graph - [.\Release\Release.axf]</title></head>
 <body><HR>
 <H1>Static Call Graph for image .\Release\Release.axf</H1><HR>
-<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060422: Last Updated: Thu May 29 19:07:55 2025
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060422: Last Updated: Tue Aug 05 11:16:45 2025
 <BR><P>
-<H3>Maximum Stack Usage =        232 bytes + Unknown(Functions without stacksize, Cycles, Untraceable Function Pointers)</H3><H3>
+<H3>Maximum Stack Usage =        216 bytes + Unknown(Functions without stacksize, Cycles, Untraceable Function Pointers)</H3><H3>
 Call chain for Maximum Stack Depth:</H3>
 __rt_entry_main &rArr; main &rArr; app_main_handler &rArr; HDEE_Write &rArr; EeRecord_Append &rArr; EeRecord_FindNewSpace &rArr; Flash_ErasePage &rArr; Flash_Operation_Ini
 <P>
@@ -182,7 +182,7 @@ Global Symbols
 <P><STRONG><a name="[e9]"></a>__rt_entry_postsh_1</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, __rtentry2.o(.ARM.Collect$$rtentry$$00000009))
 
 <P><STRONG><a name="[36]"></a>__rt_entry_main</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, __rtentry2.o(.ARM.Collect$$rtentry$$0000000D))
-<BR><BR>[Stack]<UL><LI>Max Depth = 232 + Unknown Stack Size
+<BR><BR>[Stack]<UL><LI>Max Depth = 216 + Unknown Stack Size
 <LI>Call Chain = __rt_entry_main &rArr; main &rArr; app_main_handler &rArr; HDEE_Write &rArr; EeRecord_Append &rArr; EeRecord_FindNewSpace &rArr; Flash_ErasePage &rArr; Flash_Operation_Ini
 </UL>
 <BR>[Calls]<UL><LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
@@ -1151,8 +1151,8 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;app_main_handler
 </UL>
 
-<P><STRONG><a name="[a7]"></a>app_main_handler</STRONG> (Thumb, 932 bytes, Stack size 88 bytes, app_main_process.o(i.app_main_handler))
-<BR><BR>[Stack]<UL><LI>Max Depth = 224<LI>Call Chain = app_main_handler &rArr; HDEE_Write &rArr; EeRecord_Append &rArr; EeRecord_FindNewSpace &rArr; Flash_ErasePage &rArr; Flash_Operation_Ini
+<P><STRONG><a name="[a7]"></a>app_main_handler</STRONG> (Thumb, 622 bytes, Stack size 72 bytes, app_main_process.o(i.app_main_handler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 208<LI>Call Chain = app_main_handler &rArr; HDEE_Write &rArr; EeRecord_Append &rArr; EeRecord_FindNewSpace &rArr; Flash_ErasePage &rArr; Flash_Operation_Ini
 </UL>
 <BR>[Calls]<UL><LI><a href="#[a8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;start_main_timer
 <LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;get_main_timer
@@ -1339,7 +1339,7 @@ Global Symbols
 </UL>
 
 <P><STRONG><a name="[37]"></a>main</STRONG> (Thumb, 116 bytes, Stack size 8 bytes, main.o(i.main))
-<BR><BR>[Stack]<UL><LI>Max Depth = 232<LI>Call Chain = main &rArr; app_main_handler &rArr; HDEE_Write &rArr; EeRecord_Append &rArr; EeRecord_FindNewSpace &rArr; Flash_ErasePage &rArr; Flash_Operation_Ini
+<BR><BR>[Stack]<UL><LI>Max Depth = 216<LI>Call Chain = main &rArr; app_main_handler &rArr; HDEE_Write &rArr; EeRecord_Append &rArr; EeRecord_FindNewSpace &rArr; Flash_ErasePage &rArr; Flash_Operation_Ini
 </UL>
 <BR>[Calls]<UL><LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;unused_gpio_init
 <LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;bsp_uart0_overtime

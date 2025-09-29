@@ -1,0 +1,57 @@
+<Resource>
+    <pages>
+        <page name="系统设置" id="0" />
+        <page name="数据1" id="1" />
+        <page name="数据2" id="2" />
+        <page name="数据3" id="3" />
+        <page name="数据4" id="4" />
+        <page name="数据5" id="5" />
+        <page name="数据6" id="6" />
+        <page name="数据7" id="7" />
+        <page name="数据8" id="8" />
+        <page name="数据9" id="9" />
+        <page name="数据10" id="10" />
+        <page name="数据11" id="11" />
+        <page name="数据12" id="12" />
+        <page name="数据13" id="13" />
+        <page name="数据14" id="14" />
+        <page name="数据15" id="15" />
+        <page name="数据16" id="16" />
+        <page name="数据17" id="17" />
+        <page name="数据18" id="18" />
+        <page name="数据19" id="19" />
+        <page name="数据20" id="20" />
+        <page name="数据21" id="21" />
+        <page name="数据22" id="22" />
+        <page name="数据23" id="23" />
+        <page name="数据24" id="24" />
+        <page name="数据25" id="25" />
+        <page name="数据26" id="26" />
+        <page name="数据27" id="27" />
+        <page name="数据28" id="28" />
+        <page name="数据29" id="29" />
+        <page name="数据30" id="30" />
+        <page name="数据31" id="31" />
+        <page name="数据32" id="32" />
+        <page name="数据33" id="33" />
+        <page name="数据34" id="34" />
+        <page name="数据35" id="35" />
+        <page name="数据36" id="36" />
+        <page name="数据37" id="37" />
+        <page name="数据38" id="38" />
+        <page name="数据39" id="39" />
+        <page name="数据40" id="40" />
+        <page name="IDS" id="41" />
+    </pages>
+    <images>
+        <image id="0" url="e:\projects\lora_data_sys\lora-spi-xl6\lora-spi-xl6s\江西老表铜矿专用\project-lora-常规产品v3-加信号强度-带crc-常亮-历史曲线\Images\返回主页.png" effect_width="60" effect_height="60" />
+        <image id="1" url="e:\projects\lora_data_sys\lora-spi-xl6\lora-spi-xl6s\江西老表铜矿专用\project-lora-常规产品v3-加信号强度-带crc-常亮-历史曲线\Images\显示.png" effect_width="160" effect_height="43" />
+        <image id="2" url="e:\projects\lora_data_sys\lora-spi-xl6\lora-spi-xl6s\江西老表铜矿专用\project-lora-常规产品v3-加信号强度-带crc-常亮-历史曲线\Images\显示.png" effect_width="99" effect_height="28" />
+        <image id="3" url="e:\projects\lora_data_sys\lora-spi-xl6\lora-spi-xl6s\江西老表铜矿专用\project-lora-常规产品v3-加信号强度-带crc-常亮-历史曲线\Images\设置.png" effect_width="60" effect_height="60" />
+        <image id="4" url="e:\projects\lora_data_sys\lora-spi-xl6\lora-spi-xl6s\江西老表铜矿专用\project-lora-常规产品v3-加信号强度-带crc-常亮-历史曲线\Images\题头.png" effect_width="432" effect_height="34" />
+        <image id="5" url="e:\projects\lora_data_sys\lora-spi-xl6\lora-spi-xl6s\江西老表铜矿专用\project-lora-常规产品v3-加信号强度-带crc-常亮-历史曲线\Images\下一页.png" effect_width="60" effect_height="60" />
+        <image id="6" url="e:\projects\lora_data_sys\lora-spi-xl6\lora-spi-xl6s\江西老表铜矿专用\project-lora-常规产品v3-加信号强度-带crc-常亮-历史曲线\Images\上一页.png" effect_width="60" effect_height="60" />
+        <image id="7" url="e:\projects\lora_data_sys\lora-spi-xl6\lora-spi-xl6s\江西老表铜矿专用\project-lora-常规产品v3-加信号强度-带crc-常亮-历史曲线\Images\显示.png" effect_width="100" effect_height="43" />
+    </images>
+    <waves />
+</Resource>

@@ -475,7 +475,7 @@ void app_main_handler(void)
 				}
             }
 			
-            if((ABS(samp_datas[0],samp_datas_old[0]) > 20) || (ABS(samp_datas[1],samp_datas_old[1]) > 50))  /*2度  5%的湿度变化引起上报*/
+            if((ABS(samp_datas[0],samp_datas_old[0]) > 13) || (ABS(samp_datas[1],samp_datas_old[1]) > 50))  /*2度  5%的湿度变化引起上报*/
             {
                 wakeup_times = 0;              
                 
@@ -484,7 +484,7 @@ void app_main_handler(void)
 
                 step += 1;
             }
-            else if(wakeup_times >= 1)     /*120*15 = 1800S = 30分钟 强制上报时间到了*/
+            else if(wakeup_times >= 80)     /*20分钟 强制上报时间到了*/
             {
                 samp_datas_old[0] = samp_datas[0];
                 samp_datas_old[1] = samp_datas[1];
