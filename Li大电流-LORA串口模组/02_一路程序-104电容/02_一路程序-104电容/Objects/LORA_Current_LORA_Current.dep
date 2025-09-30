@@ -1,0 +1,693 @@
+Dependencies for Project 'LORA_Current', Target 'LORA_Current': (DO NOT MODIFY !)
+CompilerVersion: 5060750::V5.06 update 6 (build 750)::.\ARMCC
+F (.\user\main.c)(0x63C65867)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (.\bsp\board_global.h)(0x68CBF6C5)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+I (.\bsp\board_gpio.h)(0x63BD3134)
+I (.\bsp\board_fifo.h)(0x61225492)
+I (.\bsp\board_uart0.h)(0x6155DE00)
+I (.\bsp\board_sys.h)(0x62488BCC)
+I (.\bsp\board_lptimer.h)(0x612119F2)
+I (.\bsp\board_current.h)(0x63BD302E)
+I (.\bsp\board_rtc.h)(0x616F8EEF)
+F (.\bsp\board_lpuart.c)(0x61FBC9B4)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_lpuart.o --omf_browse .\objects\board_lpuart.crf --depend .\objects\board_lpuart.d)
+I (.\driver\inc\lpuart.h)(0x612898E0)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+I (.\driver\inc\bt.h)(0x5ECDF70F)
+I (.\driver\inc\lpm.h)(0x5ECDF70F)
+I (bsp\board_fifo.h)(0x61225492)
+I (bsp\board_lpuart.h)(0x6155D994)
+I (bsp\board_gpio.h)(0x63BD3134)
+I (bsp\board_global.h)(0x68CBF6C5)
+F (.\bsp\board_sys.c)(0x63C6504B)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_sys.o --omf_browse .\objects\board_sys.crf --depend .\objects\board_sys.d)
+I (bsp\board_fifo.h)(0x61225492)
+I (bsp\board_uart0.h)(0x6155DE00)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+I (bsp\board_sys.h)(0x62488BCC)
+I (bsp\board_current.h)(0x63BD302E)
+I (.\driver\inc\lpm.h)(0x5ECDF70F)
+I (.\driver\inc\lpt.h)(0x5ECDF70F)
+I (bsp\board_lpuart.h)(0x6155D994)
+I (bsp\board_timer0.h)(0x615747BE)
+I (bsp\board_rtc.h)(0x616F8EEF)
+I (bsp\lora.h)(0x68CB5938)
+I (bsp\board_global.h)(0x68CBF6C5)
+F (.\bsp\board_fifo.c)(0x612254AA)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_fifo.o --omf_browse .\objects\board_fifo.crf --depend .\objects\board_fifo.d)
+I (bsp\board_fifo.h)(0x61225492)
+F (.\bsp\board_global.c)(0x68DA2FFC)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_global.o --omf_browse .\objects\board_global.crf --depend .\objects\board_global.d)
+I (bsp\board_global.h)(0x68CBF6C5)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\bsp\board_current.c)(0x68CC1AE0)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_current.o --omf_browse .\objects\board_current.crf --depend .\objects\board_current.d)
+I (bsp\board_current.h)(0x63BD302E)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+I (bsp\board_global.h)(0x68CBF6C5)
+I (bsp\board_gpio.h)(0x63BD3134)
+I (.\driver\inc\adc.h)(0x5ECDF70F)
+I (.\driver\inc\bt.h)(0x5ECDF70F)
+I (bsp\ntc_res.h)(0x66F2C3D7)
+I (bsp\routine.h)(0x61FB558C)
+I (bsp\board_lpuart.h)(0x6155D994)
+I (bsp\crc16.h)(0x5F158E81)
+F (.\bsp\board_gpio.c)(0x63BD3103)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_gpio.o --omf_browse .\objects\board_gpio.crf --depend .\objects\board_gpio.d)
+I (bsp\board_gpio.h)(0x63BD3134)
+I (bsp\board_global.h)(0x68CBF6C5)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\bsp\board_uart0.c)(0x6120B65F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_uart0.o --omf_browse .\objects\board_uart0.crf --depend .\objects\board_uart0.d)
+I (bsp\board_fifo.h)(0x61225492)
+I (bsp\board_uart0.h)(0x6155DE00)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+I (.\driver\inc\uart.h)(0x5ECDF70F)
+I (.\driver\inc\bt.h)(0x5ECDF70F)
+F (.\bsp\board_lptimer.c)(0x61565B50)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_lptimer.o --omf_browse .\objects\board_lptimer.crf --depend .\objects\board_lptimer.d)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+I (.\driver\inc\lpt.h)(0x5ECDF70F)
+I (.\driver\inc\lpm.h)(0x5ECDF70F)
+I (bsp\board_lptimer.h)(0x612119F2)
+F (.\bsp\board_timer0.c)(0x6248885E)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_timer0.o --omf_browse .\objects\board_timer0.crf --depend .\objects\board_timer0.d)
+I (bsp\board_timer0.h)(0x615747BE)
+I (.\driver\inc\bt.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\bsp\board_rtc.c)(0x66F36CE0)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\board_rtc.o --omf_browse .\objects\board_rtc.crf --depend .\objects\board_rtc.d)
+I (.\driver\inc\rtc.h)(0x616F8D1B)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+I (bsp\board_rtc.h)(0x616F8EEF)
+F (.\bsp\routine.c)(0x625EA82E)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\routine.o --omf_browse .\objects\routine.crf --depend .\objects\routine.d)
+I (bsp\routine.h)(0x61FB558C)
+F (.\bsp\lora.c)(0x62488C0D)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\lora.o --omf_browse .\objects\lora.crf --depend .\objects\lora.d)
+I (bsp\lora.h)(0x68CB5938)
+I (bsp\board_global.h)(0x68CBF6C5)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+I (bsp\board_fifo.h)(0x61225492)
+I (bsp\board_lpuart.h)(0x6155D994)
+F (.\bsp\crc16.c)(0x5F15C087)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\crc16.o --omf_browse .\objects\crc16.crf --depend .\objects\crc16.d)
+I (bsp\crc16.h)(0x5F158E81)
+F (.\driver\src\adc.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\adc.o --omf_browse .\objects\adc.crf --depend .\objects\adc.d)
+I (.\driver\inc\adc.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\adt.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\adt.o --omf_browse .\objects\adt.crf --depend .\objects\adt.d)
+I (.\driver\inc\adt.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\bt.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\bt.o --omf_browse .\objects\bt.crf --depend .\objects\bt.d)
+I (.\driver\inc\bt.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\clk.c)(0x61701030)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\clk.o --omf_browse .\objects\clk.crf --depend .\objects\clk.d)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\crc.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\crc.o --omf_browse .\objects\crc.crf --depend .\objects\crc.d)
+I (.\driver\inc\crc.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\ddl.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\ddl.o --omf_browse .\objects\ddl.crf --depend .\objects\ddl.d)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\flash.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\flash.o --omf_browse .\objects\flash.crf --depend .\objects\flash.d)
+I (.\driver\inc\flash.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\gpio.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\i2c.c)(0x5ECDF9BE)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\i2c.o --omf_browse .\objects\i2c.crf --depend .\objects\i2c.d)
+I (.\driver\inc\i2c.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\interrupts_hc32l110.c)(0x6190F2A3)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\interrupts_hc32l110.o --omf_browse .\objects\interrupts_hc32l110.crf --depend .\objects\interrupts_hc32l110.d)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+I (.\driver\inc\rtc.h)(0x616F8D1B)
+F (.\driver\src\lpm.c)(0x611A7BAA)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\lpm.o --omf_browse .\objects\lpm.crf --depend .\objects\lpm.d)
+I (.\driver\inc\lpm.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\lpt.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\lpt.o --omf_browse .\objects\lpt.crf --depend .\objects\lpt.d)
+I (.\driver\inc\lpt.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\lpuart.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\lpuart.o --omf_browse .\objects\lpuart.crf --depend .\objects\lpuart.d)
+I (.\driver\inc\lpuart.h)(0x612898E0)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\lvd.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\lvd.o --omf_browse .\objects\lvd.crf --depend .\objects\lvd.d)
+I (.\driver\inc\lvd.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\pca.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\pca.o --omf_browse .\objects\pca.crf --depend .\objects\pca.d)
+I (.\driver\inc\pca.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\reset.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\reset.o --omf_browse .\objects\reset.crf --depend .\objects\reset.d)
+I (.\driver\inc\reset.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\rtc.c)(0x616F9961)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\rtc.o --omf_browse .\objects\rtc.crf --depend .\objects\rtc.d)
+I (.\driver\inc\rtc.h)(0x616F8D1B)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\spi.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\spi.o --omf_browse .\objects\spi.crf --depend .\objects\spi.d)
+I (.\driver\inc\spi.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\trim.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\trim.o --omf_browse .\objects\trim.crf --depend .\objects\trim.d)
+I (.\driver\inc\trim.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\uart.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\uart.o --omf_browse .\objects\uart.crf --depend .\objects\uart.d)
+I (.\driver\inc\uart.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\vc.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\vc.o --omf_browse .\objects\vc.crf --depend .\objects\vc.d)
+I (.\driver\inc\vc.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\driver\src\wdt.c)(0x5ECDF70F)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\wdt.o --omf_browse .\objects\wdt.crf --depend .\objects\wdt.d)
+I (.\driver\inc\wdt.h)(0x5ECDF70F)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (.\common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (.\common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
+F (.\common\startup_hc32l110.s)(0x5F2386F7)(--cpu Cortex-M0+ -g --apcs=interwork -I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include--pd "__UVISION_VERSION SETA 531" --pd "_RTE_ SETA 1" --pd "_RTE_ SETA 1"--list .\listings\startup_hc32l110.lst --xref -o .\objects\startup_hc32l110.o --depend .\objects\startup_hc32l110.d)
+F (.\common\system_hc32l110.c)(0x5ED73C20)(-c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I .\bsp -I .\common -I .\driver\inc -I .\user-I.\RTE\_LORA_Current-ID:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include-ID:\Users\HP\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="531" -D_RTE_ -D_RTE_-o .\objects\system_hc32l110.o --omf_browse .\objects\system_hc32l110.crf --depend .\objects\system_hc32l110.d)
+I (common\base_types.h)(0x5ECDF70F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5EC77604)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5EC775FC)
+I (D:\Keil_v5\ARM\ARMCC\include\assert.h)(0x5EC775FC)
+I (common\hc32l110.h)(0x5ECDF70F)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm0plus.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8ED122)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8306C2)
+I (D:\Users\HP\AppData\Local\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5E8ED122)
+I (common\system_hc32l110.h)(0x5ED73BA1)
+I (.\driver\inc\ddl.h)(0x5ECDF70F)
+I (.\driver\inc\clk.h)(0x5ECDF70F)
+I (.\driver\inc\interrupts_hc32l110.h)(0x5ECDF70F)
+I (.\driver\inc\gpio.h)(0x5ECDF837)
+I (.\user\ddl_device.h)(0x5F2386F7)
