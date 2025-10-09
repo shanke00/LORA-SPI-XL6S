@@ -8,8 +8,6 @@ uint16_t wakeup_times = 0;
 
 int16_t samp_datas[7] = {0};          /*0=温度  1湿度  2PTC   3NTC   4光照度   5KTC温度  6PTC校準數據*/
 int16_t samp_datas_old[7] = {0};          /*0=温度  1湿度  2PTC   3NTC   4光照度   5KTC温度  6PTC校準數據-----旧数值*/ 
-int16_t sample[2] = {0,0};
-uint8_t sample_index = 0;
 
 uint16_t slave_id = 0;
 
@@ -446,11 +444,9 @@ void app_main_handler(void)
 			ad_chip_Power_init();             //AD转换芯片上电 
 			spi_gpio_init();
 		    
-            bsp_delay_us(200000);            //AD转换芯片上电后需要一点延时200ms     
-            start_main_timer(500); 
+            bsp_delay_us(200000);             //AD转换芯片上电后需要一点延时200ms     
             
             wakeup_times++;
-            sample_index = 0;
 
 			step += 1;
 		break;
@@ -505,11 +501,6 @@ void app_main_handler(void)
                     Rtc_EnableFunc(RtcCount);
                     step = 5;                      /*继续休眠*/
                 }                   
-            }
-            else if(get_main_timer())
-            {
-                ad_chip_power_off();         //到此处，AD芯片就可以掉电了
-                step += 1;                    //继续休眠
             }
 		break;
 		
