@@ -27,7 +27,7 @@ int32_t main(void)
     unused_gpio_init();
 	bsp_systick_init();
 	
-	bsp_rtc_init(30);
+	bsp_rtc_init(20);
 	
 	bsp_uart1_init(9600);
 	

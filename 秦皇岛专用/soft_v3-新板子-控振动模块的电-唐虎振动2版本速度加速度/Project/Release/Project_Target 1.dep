@@ -1,5 +1,5 @@
 Dependencies for Project 'Project', Target 'Target 1': (DO NOT MODIFY !)
-F (..\Usr\main.c)(0x6838393A)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\main.o --omf_browse .\release\main.crf --depend .\release\main.d)
+F (..\Usr\main.c)(0x68E795D7)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\main.o --omf_browse .\release\main.crf --depend .\release\main.d)
 I (..\Usr\includes.h)(0x682DBB22)
 I (..\Std_Library\inc\ddl.h)(0x623AFC38)
 I (..\Std_Library\base_types.h)(0x623AFC34)

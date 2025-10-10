@@ -432,7 +432,7 @@ void app_main_handler(void)
 		
 		
 		case 5:	
-			app_enter_wfi();				  /*进入低功耗模式*/
+			app_enter_wfi();				  /*进入低功耗模式*/ 
 		
 										      /*被RTC唤醒后从此处开始运行*/
             Rtc_DisableFunc(RtcCount);        /*停止RTC的计数，开始处理传感器的数据*/

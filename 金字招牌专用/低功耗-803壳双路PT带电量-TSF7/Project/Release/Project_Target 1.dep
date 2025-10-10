@@ -35,7 +35,7 @@ I (..\Radio\sx126x.h)(0x5BBF0272)
 I (..\Radio\sx126x-board.h)(0x5BBF0D86)
 I (..\Usr\app_main_process.h)(0x623AFC48)
 F (..\Usr\includes.h)(0x66F24D7A)()
-F (..\Usr\app_main_process.c)(0x68D79D84)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\app_main_process.o --omf_browse .\release\app_main_process.crf --depend .\release\app_main_process.d)
+F (..\Usr\app_main_process.c)(0x68E775D4)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\HDSC\HC32L110\1.0.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="523"-o .\release\app_main_process.o --omf_browse .\release\app_main_process.crf --depend .\release\app_main_process.d)
 I (..\Usr\app_main_process.h)(0x623AFC48)
 I (..\Usr\includes.h)(0x66F24D7A)
 I (..\Std_Library\inc\ddl.h)(0x623AFC3A)

@@ -545,6 +545,7 @@ void app_main_handler(void)
 //					{
 						wakeup_times = 0;              /*推迟强制上报时间*/
 						samp_datas_old[2] = samp_datas[2];
+					    samp_datas_old[3] = samp_datas[3];
 						step += 1;                                
 //					}
 //					else
@@ -556,6 +557,7 @@ void app_main_handler(void)
                 else if(wakeup_times >= 60)     /*5分钟 强制上报时间到了*/
                 {
                     samp_datas_old[2] = samp_datas[2];
+					samp_datas_old[3] = samp_datas[3];
 
                     wakeup_times = 0;
                     step += 1;

@@ -63,18 +63,18 @@ void spi_gpio_init(void)
 
 void ad_chip_Power_init(void)
 {
-	Gpio_InitIOExt(3,3, GpioDirOut, FALSE, FALSE, FALSE, FALSE);
-	Gpio_SetIO(3,3,TRUE);    
+	Gpio_InitIOExt(0,3, GpioDirOut, FALSE, FALSE, FALSE, FALSE);
+	Gpio_SetIO(0,3,TRUE);    
 }
 
 void ad_chip_power_on(void)
 {
-    Gpio_SetIO(3,3,TRUE);    
+    Gpio_SetIO(0,3,TRUE);    
 }
 
 void ad_chip_power_off(void)
 {
-    Gpio_SetIO(3,3,FALSE);   
+    Gpio_SetIO(0,3,FALSE);   
 }
 
 

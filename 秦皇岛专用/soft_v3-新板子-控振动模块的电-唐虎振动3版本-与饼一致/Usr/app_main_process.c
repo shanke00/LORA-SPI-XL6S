@@ -500,8 +500,11 @@ void app_main_handler(void)
 //				samp_datas[6] = (uart1_device.rxbuf[7] << 8) + uart1_device.rxbuf[8];      //2 Y加速度
 //				samp_datas[7] = (uart1_device.rxbuf[9] << 8) + uart1_device.rxbuf[10];     //3 Z加速度
 				samp_datas[0] = (uart1_device.rxbuf[11] << 8) + uart1_device.rxbuf[12];    //4 X速度有效值
+				if(samp_datas[0] > 1100)  samp_datas[0] = 1050;
 				samp_datas[1] = (uart1_device.rxbuf[13] << 8) + uart1_device.rxbuf[14];    //5 Y速度有效值
+				if(samp_datas[1] > 1100)  samp_datas[1] = 1050;
 				samp_datas[2] = (uart1_device.rxbuf[15] << 8) + uart1_device.rxbuf[16];    //6 Z速度有效值
+				if(samp_datas[2] > 1100)  samp_datas[2] = 1050;
 				samp_datas[3] = (uart1_device.rxbuf[17] << 8) + uart1_device.rxbuf[18];    //7 温度
 //				samp_datas[8] = (uart1_device.rxbuf[19] << 8) + uart1_device.rxbuf[20];    //8
 //				samp_datas[9] = (uart1_device.rxbuf[21] << 8) + uart1_device.rxbuf[22];    //9
@@ -516,7 +519,7 @@ void app_main_handler(void)
 //				samp_datas[18] = (uart1_device.rxbuf[39] << 8) + uart1_device.rxbuf[40];   //18
 //				samp_datas[19] = (uart1_device.rxbuf[41] << 8) + uart1_device.rxbuf[42];   //19
 
-                if((ABS(samp_datas[7],samp_datas_old[7]) >= 15))  /*Z轴*/ 
+                if((ABS(samp_datas[2],samp_datas_old[2]) >= 15))  /*Z轴*/ 
                 {
 //					if(samp_datas_old[2] != 0)  //保证分母不为0
 //					{
@@ -532,7 +535,7 @@ void app_main_handler(void)
 //					if(ktc_fluc >= 0.2)
 //					{
 						wakeup_times = 0;              /*推迟强制上报数据*/
-						samp_datas_old[7] = samp_datas[7];
+						samp_datas_old[2] = samp_datas[2];
 						step += 1;
 //					}
 //                    else
@@ -543,7 +546,7 @@ void app_main_handler(void)
                 }
 				else if(wakeup_times >= 67)     /* 1800s 30min 强制上报时间到了*/
 				{
-					samp_datas_old[7] = samp_datas[7];
+					samp_datas_old[2] = samp_datas[2];
 
 					wakeup_times = 0;
 					step += 1;
