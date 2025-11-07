@@ -1,6 +1,6 @@
 #include "app_rs485_datas.h"
 
-#define VERSION  1015
+#define VERSION  1016
 
 #define uart0_device   usart1_device          //第一路485
 #define uart3_device   usart5_device          //第二路485

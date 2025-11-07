@@ -58,3 +58,7 @@ dkms.conf
 *.PcbDocPreview
 *.PrjPcbStructure
 *.crf
+*.lst
+*.txt
+*.lst
+*.txt

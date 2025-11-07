@@ -627,7 +627,7 @@ N */
 N
 N#ifndef __stdint_h
 N#define __stdint_h
-N#define __ARMCLIB_VERSION 5060019
+N#define __ARMCLIB_VERSION 5060044
 N
 N  #ifdef __INT64_TYPE__
 S    /* armclang predefines '__INT64_TYPE__' and '__INT64_C_SUFFIX__' */
@@ -1772,7 +1772,7 @@ Nextern int32_t __REVSH(int16_t value);
 N
 N
 N#if (__ARMCC_VERSION < 400000)
-X#if (5060422 < 400000)
+X#if (5060960 < 400000)
 S
 S/**
 S * @brief  Remove the exclusive lock created by ldrex
@@ -29328,7 +29328,7 @@ N */
 N
 N#ifndef __bool_true_false_are_defined
 N#define __bool_true_false_are_defined 1
-N#define __ARMCLIB_VERSION 5060019
+N#define __ARMCLIB_VERSION 5060044
 N
 N  #ifndef __cplusplus /* In C++, 'bool', 'true' and 'false' and keywords */
 N    #define bool _Bool
@@ -30987,7 +30987,7 @@ N */
 N
 N#ifndef __string_h
 N#define __string_h
-N#define __ARMCLIB_VERSION 5060019
+N#define __ARMCLIB_VERSION 5060044
 N
 N#define _ARMABI __declspec(__nothrow)
 N
@@ -31534,7 +31534,7 @@ N */
 N
 N#ifndef __stdlib_h
 N#define __stdlib_h
-N#define __ARMCLIB_VERSION 5060019
+N#define __ARMCLIB_VERSION 5060044
 N
 N#if defined(__clang__) || (defined(__ARMCC_VERSION) && !defined(__STRICT_ANSI__))
 X#if 0L || (1L && !0L)
@@ -34175,6 +34175,20 @@ N
 N                            shinei_wendu = (RX_Buffer_Usr[7] << 8) | RX_Buffer_Usr[8];
 N                            shinei_shidu = (RX_Buffer_Usr[9] << 8) | RX_Buffer_Usr[10];
 N                            
+N                            battery_num = (RX_Buffer_Usr[11] << 8) + RX_Buffer_Usr[12];
+N                            if(battery_num >= 360)
+N                            {
+N                                battery_disp = 100;
+N                            }
+N                            else if(battery_num <= 300)
+N                            {
+N                                battery_num = 0;
+N                            }
+N                            else
+N                            {
+N                                battery_disp = (battery_num - 300)*10/6;
+N                            }                            
+N                            
 N                            recv_id = (RX_Buffer_Usr[5] << 8) + RX_Buffer_Usr[6];
 N							recv_id_xianshi = recv_id;
 N                            
@@ -34230,7 +34244,7 @@ N                                            hmi_datas_print((i/6)+1,3+(i%6)*5,r
 X                                            hmi_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,0xCEC2CAAA,shinei_wendu,shinei_shidu,0xCEB4BDD3);
 N                                        }
 N
-N										hmi_datas_print_rssi((i/6)+1,33+(i%6),RssiValue);
+N										hmi_datas_print_rssi((i/6)+1,33+(i%6),battery_disp);//显示信号强度
 N
 N										wendu_all_list[i] = shinei_wendu;
 N										shidu_all_list[i] = shinei_shidu;
@@ -34251,7 +34265,6 @@ N											config_datas[544+i*6+2] = RX_Buffer_Usr[7];
 N											config_datas[544+i*6+3] = RX_Buffer_Usr[8];
 N											config_datas[544+i*6+4] = RX_Buffer_Usr[9];
 N											config_datas[544+i*6+5] = RX_Buffer_Usr[10];                                                
-N											
 N										}
 N
 N										rx240_timer[i].count = clear_time;   //240*30 = 7200秒，2小时清零 
@@ -36429,7 +36442,269 @@ N											emgercy_report_flag = 1;
 N										}										
 N									}
 N								} 								         						
-N						}						
+N						}
+N						else if(RX_Buffer_Usr[4] == 33)  /*33-THZD占 4个传感器位置  速度  振幅  频率  温度*/
+N						{
+N#if JIAOYAN == 1                            
+X#if 1 == 1                            
+N                            crc_node = crc16_modbus(RX_Buffer_Usr,28);  //计算收到的节点的CRC16的值
+N                            if(crc_node != (uint16_t)((RX_Buffer_Usr[28] << 8) + RX_Buffer_Usr[29])) 
+N                            {
+N                                if(crc_node != (uint16_t)((RX_Buffer_Usr[29] << 8) + RX_Buffer_Usr[28])) //不管高低怎么排列
+N                                {
+N                                    step += 1;
+N                                    break;
+N                                }
+N                            }
+N#endif    							
+N                                shinei_wendu = (RX_Buffer_Usr[7] << 8) | RX_Buffer_Usr[8];  //X速度
+N                                shinei_shidu = (RX_Buffer_Usr[9] << 8) | RX_Buffer_Usr[10]; //Y速度
+N							
+N							    battery_num = (RX_Buffer_Usr[23] << 8) + RX_Buffer_Usr[24];
+N								if(battery_num >= 360)
+N								{
+N									battery_disp = 100;
+N								}
+N								else if(battery_num <= 300)
+N								{
+N									battery_num = 0;
+N								}
+N								else
+N								{
+N									battery_disp = (battery_num - 300)*10/6;
+N								}							
+N							 
+N
+N//                                if(shinei_wendu != 0xD8F1)
+N//                                {
+N//                                    if((int16_t)shinei_wendu > 10000 || (int16_t)shinei_wendu < 0)  // -40 - 200度
+N//                                    {
+N//                                        step += 1;
+N//                                        break;
+N//                                    }    
+N//                                }
+N//                                if(shinei_shidu != 0xD8F1)
+N//                                {
+N//                                    if((int16_t)shinei_shidu > 10000 || (int16_t)shinei_shidu < 0)  //
+N//                                    {
+N//                                        step += 1;
+N//                                        break;
+N//                                    }    
+N//                                }								
+N                                
+N                                recv_id = (RX_Buffer_Usr[5] << 8) + RX_Buffer_Usr[6];
+N								recv_id_xianshi = recv_id;
+N
+N                                    for(i = 0; i < 240; i++)  //放到报警序列里
+N                                    {
+N                                        if(((config_datas[32+2*i+0] << 8) + config_datas[32+2*i+1]) == recv_id)
+N                                        { 									
+N											
+N                                            hmi_unmeasure_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,SANZHOU,shinei_wendu,shinei_shidu,ZHENGCHANG);
+X                                            hmi_unmeasure_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,0xC8FDD6E1,shinei_wendu,shinei_shidu,0xD5FDB3A3);
+N											hmi_datas_print_rssi((i/6)+1,33+(i%6),battery_disp);
+N											
+N											write_temp[0] = 0x00; //传感器类型
+N											write_temp[1] = 25;    //传感器类型
+N											write_temp[2] = (shinei_wendu >> 8) & 0xff;
+N											write_temp[3] = shinei_wendu & 0xff;
+N											write_temp[4] = (shinei_shidu >> 8) & 0xff;
+N											write_temp[5] = shinei_shidu & 0xff;			
+N											EEPROM_Write(write_temp,0x400+6*i,6);	
+N
+N											if((544+i*6+5) < 1984)  //防止数组溢出                        
+N											{
+N												config_datas[544+i*6+0] = 0x00;
+N												config_datas[544+i*6+1] = 25;    
+N												config_datas[544+i*6+2] = (shinei_wendu >> 8) & 0xff;
+N												config_datas[544+i*6+3] = shinei_wendu & 0xff;
+N												config_datas[544+i*6+4] = (shinei_shidu >> 8) & 0xff;
+N												config_datas[544+i*6+5] = shinei_shidu & 0xff;		
+N												
+N												rx240_timer[i].count = clear_time;   //240*30 = 7200秒，2小时清零 
+N											}											
+N                                        }
+N                                    }                   
+N
+N                                shinei_wendu = (RX_Buffer_Usr[11] << 8) | RX_Buffer_Usr[12];   //Z轴速度
+N                                shinei_shidu = (RX_Buffer_Usr[17] << 8) | RX_Buffer_Usr[18];   //X轴振幅
+N							
+N									
+N//                                if(shinei_wendu != 0xD8F1)
+N//                                {
+N//                                    if((int16_t)shinei_wendu > 10000 || (int16_t)shinei_wendu < 0)  //
+N//                                    {
+N//                                        step += 1;
+N//                                        break;
+N//                                    }    
+N//                                }
+N//                                if(shinei_shidu != 0xD8F1)
+N//                                {
+N//                                    if((int16_t)shinei_shidu > 20000 || (int16_t)shinei_shidu < 0)  //
+N//                                    {
+N//                                        step += 1;
+N//                                        break;
+N//                                    }    
+N//                                }								
+N                                
+N                                recv_id = (RX_Buffer_Usr[5] << 8) + RX_Buffer_Usr[6] + 1;
+N								recv_id_xianshi = recv_id;
+N  
+N                                    for(i = 0; i < 240; i++)  //放到报警序列里
+N                                    {
+N                                        if(((config_datas[32+2*i+0] << 8) + config_datas[32+2*i+1]) == recv_id)
+N                                        { 
+N											
+N                                            hmi_unmeasure_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,SANZHOU,shinei_wendu,shinei_shidu,ZHENGCHANG);
+X                                            hmi_unmeasure_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,0xC8FDD6E1,shinei_wendu,shinei_shidu,0xD5FDB3A3);
+N											hmi_datas_print_rssi((i/6)+1,33+(i%6),battery_disp);										
+N											
+N											zhendong_all_list[i*2+0] = -9999;         //
+N											zhendong_all_list[i*2+1] = shinei_shidu;  //X轴振幅
+N
+N											write_temp[0] = 0x00; //传感器类型
+N											write_temp[1] = 25;    //传感器类型
+N											write_temp[2] = (shinei_wendu >> 8) & 0xff;
+N											write_temp[3] = shinei_wendu & 0xff;
+N											write_temp[4] = (shinei_shidu >> 8) & 0xff;
+N											write_temp[5] = shinei_shidu & 0xff;		
+N											EEPROM_Write(write_temp,0x400+6*i,6);	
+N
+N											if((544+i*6+5) < 1984)  //防止数组溢出                        
+N											{
+N												config_datas[544+i*6+0] = 0x00;
+N												config_datas[544+i*6+1] = 25;    
+N												config_datas[544+i*6+2] = (shinei_wendu >> 8) & 0xff;
+N												config_datas[544+i*6+3] = shinei_wendu & 0xff;
+N												config_datas[544+i*6+4] = (shinei_shidu >> 8) & 0xff;
+N												config_datas[544+i*6+5] = shinei_shidu & 0xff;		
+N												
+N												rx240_timer[i].count = clear_time;   //240*30 = 7200秒，2小时清零 
+N												emgercy_report_flag = 1;  //立即上报数据
+N											}											
+N                                        }
+N										
+N                                    }    
+N
+N                                shinei_wendu = (RX_Buffer_Usr[19] << 8) | RX_Buffer_Usr[20];   //Y轴振幅
+N                                shinei_shidu = (RX_Buffer_Usr[21] << 8) | RX_Buffer_Usr[22];   //Z轴振幅
+N							
+N                                
+N//                                if(shinei_wendu != 0xD8F1)
+N//                                {
+N//                                    if((int16_t)shinei_wendu > 20000 || (int16_t)shinei_wendu < 0)  //
+N//                                    {
+N//                                        step += 1;
+N//                                        break;
+N//                                    }    
+N//                                }
+N//                                if(shinei_shidu != 0xD8F1)
+N//                                {
+N//                                    if((int16_t)shinei_shidu > 20000 || (int16_t)shinei_shidu < 0)  //
+N//                                    {
+N//                                        step += 1;
+N//                                        break;
+N//                                    }    
+N//                                }								
+N                                
+N                                recv_id = (RX_Buffer_Usr[5] << 8) + RX_Buffer_Usr[6] + 2;
+N								recv_id_xianshi = recv_id;
+N  
+N                                    for(i = 0; i < 240; i++)  //放到报警序列里
+N                                    {
+N                                        if(((config_datas[32+2*i+0] << 8) + config_datas[32+2*i+1]) == recv_id)
+N                                        { 
+N											
+N                                            hmi_unmeasure_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,SANZHOU,shinei_wendu,shinei_shidu,ZHENGCHANG);
+X                                            hmi_unmeasure_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,0xC8FDD6E1,shinei_wendu,shinei_shidu,0xD5FDB3A3);
+N											hmi_datas_print_rssi((i/6)+1,33+(i%6),battery_disp);
+N											
+N											zhendong_all_list[i*2+0] = shinei_wendu;         //
+N											zhendong_all_list[i*2+1] = shinei_shidu;  //X轴振幅
+N
+N											write_temp[0] = 0x00; //传感器类型
+N											write_temp[1] = 25;    //传感器类型
+N											write_temp[2] = (shinei_wendu >> 8) & 0xff;
+N											write_temp[3] = shinei_wendu & 0xff;
+N											write_temp[4] = (shinei_shidu >> 8) & 0xff;
+N											write_temp[5] = shinei_shidu & 0xff;			
+N											EEPROM_Write(write_temp,0x400+6*i,6);	
+N
+N											if((544+i*6+5) < 1984)  //防止数组溢出                        
+N											{
+N												config_datas[544+i*6+0] = 0x00;
+N												config_datas[544+i*6+1] = 25;    
+N												config_datas[544+i*6+2] = (shinei_wendu >> 8) & 0xff;
+N												config_datas[544+i*6+3] = shinei_wendu & 0xff;
+N												config_datas[544+i*6+4] = (shinei_shidu >> 8) & 0xff;
+N												config_datas[544+i*6+5] = shinei_shidu & 0xff;		
+N												
+N												rx240_timer[i].count = clear_time;   //240*30 = 7200秒，2小时清零 
+N												emgercy_report_flag = 1;  //立即上报数据
+N											}											
+N                                        }
+N										
+N                                    } 
+N
+N
+N
+N                                shinei_wendu = (RX_Buffer_Usr[15] << 8) | RX_Buffer_Usr[16];   //Z频率
+N                                shinei_shidu = (RX_Buffer_Usr[13] << 8) | RX_Buffer_Usr[14];   //温度
+N							
+N                                
+N//                                if(shinei_wendu != 0xD8F1)
+N//                                {
+N//                                    if((int16_t)shinei_wendu > 20000 || (int16_t)shinei_wendu < 0)  //
+N//                                    {
+N//                                        step += 1;
+N//                                        break;
+N//                                    }    
+N//                                }
+N//                                if(shinei_shidu != 0xD8F1)
+N//                                {
+N//                                    if((int16_t)shinei_shidu > 1000 || (int16_t)shinei_shidu < 0)  //
+N//                                    {
+N//                                        step += 1;
+N//                                        break;
+N//                                    }    
+N//                                }								
+N                                
+N                                recv_id = (RX_Buffer_Usr[5] << 8) + RX_Buffer_Usr[6] + 3;
+N								recv_id_xianshi = recv_id;
+N  
+N                                    for(i = 0; i < 240; i++)  //放到报警序列里
+N                                    {
+N                                        if(((config_datas[32+2*i+0] << 8) + config_datas[32+2*i+1]) == recv_id)
+N                                        { 
+N											
+N                                            hmi_unmeasure_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,SANZHOU,shinei_wendu,shinei_shidu,ZHENGCHANG);
+X                                            hmi_unmeasure_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,0xC8FDD6E1,shinei_wendu,shinei_shidu,0xD5FDB3A3);
+N											hmi_datas_print_rssi((i/6)+1,33+(i%6),battery_disp);											
+N
+N											write_temp[0] = 0x00; //传感器类型
+N											write_temp[1] = 25;    //传感器类型
+N											write_temp[2] = (shinei_wendu >> 8) & 0xff;
+N											write_temp[3] = shinei_wendu & 0xff;
+N											write_temp[4] = (shinei_shidu >> 8) & 0xff;
+N											write_temp[5] = shinei_shidu & 0xff;			
+N											EEPROM_Write(write_temp,0x400+6*i,6);	
+N
+N											if((544+i*6+5) < 1984)  //防止数组溢出                        
+N											{
+N												config_datas[544+i*6+0] = 0x00;
+N												config_datas[544+i*6+1] = 25;    
+N												config_datas[544+i*6+2] = (shinei_wendu >> 8) & 0xff;
+N												config_datas[544+i*6+3] = shinei_wendu & 0xff;
+N												config_datas[544+i*6+4] = (shinei_shidu >> 8) & 0xff;
+N												config_datas[544+i*6+5] = shinei_shidu & 0xff;		
+N												
+N												rx240_timer[i].count = clear_time;   //240*30 = 7200秒，2小时清零 
+N												emgercy_report_flag = 1;  //立即上报数据
+N											}											
+N                                        }
+N										
+N                                    }									
+N								}						
 N                        
 N                        step += 1;
 N                    }

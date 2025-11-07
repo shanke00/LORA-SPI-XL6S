@@ -599,7 +599,7 @@ N */
 N
 N#ifndef __stdint_h
 N#define __stdint_h
-N#define __ARMCLIB_VERSION 5060019
+N#define __ARMCLIB_VERSION 5060044
 N
 N  #ifdef __INT64_TYPE__
 S    /* armclang predefines '__INT64_TYPE__' and '__INT64_C_SUFFIX__' */
@@ -1744,7 +1744,7 @@ Nextern int32_t __REVSH(int16_t value);
 N
 N
 N#if (__ARMCC_VERSION < 400000)
-X#if (5060422 < 400000)
+X#if (5060960 < 400000)
 S
 S/**
 S * @brief  Remove the exclusive lock created by ldrex
@@ -29300,7 +29300,7 @@ N */
 N
 N#ifndef __bool_true_false_are_defined
 N#define __bool_true_false_are_defined 1
-N#define __ARMCLIB_VERSION 5060019
+N#define __ARMCLIB_VERSION 5060044
 N
 N  #ifndef __cplusplus /* In C++, 'bool', 'true' and 'false' and keywords */
 N    #define bool _Bool
@@ -30959,7 +30959,7 @@ N */
 N
 N#ifndef __string_h
 N#define __string_h
-N#define __ARMCLIB_VERSION 5060019
+N#define __ARMCLIB_VERSION 5060044
 N
 N#define _ARMABI __declspec(__nothrow)
 N
@@ -31506,7 +31506,7 @@ N */
 N
 N#ifndef __stdlib_h
 N#define __stdlib_h
-N#define __ARMCLIB_VERSION 5060019
+N#define __ARMCLIB_VERSION 5060044
 N
 N#if defined(__clang__) || (defined(__ARMCC_VERSION) && !defined(__STRICT_ANSI__))
 X#if 0L || (1L && !0L)
@@ -32623,7 +32623,7 @@ N
 N#endif
 L 2 "..\UserApp\app_rs485_datas.c" 2
 N
-N#define VERSION  1015
+N#define VERSION  1016
 N
 N#define uart0_device   usart1_device          //第一路485
 N#define uart3_device   usart5_device          //第二路485
@@ -32698,9 +32698,9 @@ N    data[2] = 0x00;
 N    data[3] = 0x01;       //0001 起始号
 N
 N    data[4] = (VERSION >> 8) & 0xff;       
-X    data[4] = (1015 >> 8) & 0xff;       
+X    data[4] = (1016 >> 8) & 0xff;       
 N    data[5] = VERSION & 0xff;       //0002 版本号 0
-X    data[5] = 1015 & 0xff;       
+X    data[5] = 1016 & 0xff;       
 N    
 N    data[6] = 0x00;       
 N    data[7] = 0x00;       //0003 是否2小时清零  =0禁止   =1开启
@@ -32967,9 +32967,9 @@ N			START_ID = (config_datas[2] << 8) + config_datas[3];
 N			END_ID = START_ID + 239;
 N			
 N			config_datas[4] = (VERSION >> 8) & 0xff;       
-X			config_datas[4] = (1015 >> 8) & 0xff;       
+X			config_datas[4] = (1016 >> 8) & 0xff;       
 N			config_datas[5] = VERSION & 0xff;			
-X			config_datas[5] = 1015 & 0xff;			
+X			config_datas[5] = 1016 & 0xff;			
 N			
 N			beep_stat.light_time = 50;
 N		    beep_stat.loop_times = 1; 			
@@ -34410,13 +34410,13 @@ N
 N
 N    cmd_data[6] = 12;
 N    cmd_data[7] = VERSION/1000 + '0';
-X    cmd_data[7] = 1015/1000 + '0';
+X    cmd_data[7] = 1016/1000 + '0';
 N    cmd_data[8] = VERSION/100%10 + '0'; 
-X    cmd_data[8] = 1015/100%10 + '0'; 
+X    cmd_data[8] = 1016/100%10 + '0'; 
 N    cmd_data[9] = VERSION/10%10 + '0';
-X    cmd_data[9] = 1015/10%10 + '0';
+X    cmd_data[9] = 1016/10%10 + '0';
 N    cmd_data[10] = VERSION%10 + '0'; 
-X    cmd_data[10] = 1015%10 + '0'; 
+X    cmd_data[10] = 1016%10 + '0'; 
 N    
 N    crc_byte2 = crc16_modbus(cmd_data+1,10);
 N    cmd_data[11] = (crc_byte2 >> 8) & 0xFF;
