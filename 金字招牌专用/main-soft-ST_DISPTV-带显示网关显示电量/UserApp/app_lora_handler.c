@@ -1815,8 +1815,22 @@ void app_lora_handle(void)
                             }
 #endif                         
                             
-                            shinei_wendu = (RX_Buffer_Usr[23] << 8) | RX_Buffer_Usr[24];  /*阻值*/
+                            
                             shinei_shidu = (RX_Buffer_Usr[21] << 8) | RX_Buffer_Usr[22];  /*是否有水*/
+                            battery_num = (RX_Buffer_Usr[23] << 8) | RX_Buffer_Usr[24];  /* 电池电压 */
+                            
+							if(battery_num >= 360)
+							{
+								battery_disp = 100;
+							}
+							else if(battery_num <= 300)
+							{
+								battery_num = 0;
+							}
+							else
+							{
+								battery_disp = (battery_num - 300)*10/6;
+							}                            
                             
                             recv_id = (RX_Buffer_Usr[5] << 8) + RX_Buffer_Usr[6];
 							recv_id_xianshi = recv_id;
@@ -1827,7 +1841,7 @@ void app_lora_handle(void)
                                     if(((config_datas[32+2*i+0] << 8) + config_datas[32+2*i+1]) == recv_id) 
                                     { 
                                        hmi_unmeasure_datas_print((i/6)+1,3+(i%6)*5,recv_id_xianshi,SHUIJIN,shinei_wendu,shinei_shidu,ZHENGCHANG);
-									   hmi_datas_print_rssi((i/6)+1,33+(i%6),RssiValue);//显示信号强度
+									   hmi_datas_print_rssi((i/6)+1,33+(i%6),battery_disp);//显示电池电压的百分比
 										
 										write_temp[0] = 0x00; //传感器类型
 										write_temp[1] = 3;    //传感器类型
@@ -1836,6 +1850,8 @@ void app_lora_handle(void)
 										write_temp[4] = RX_Buffer_Usr[21];
 										write_temp[5] = RX_Buffer_Usr[22];		
 										EEPROM_Write(write_temp,0x400+6*i,6);
+                                        
+                                        menci_all_list[i] = shinei_shidu;
 										
 										if((544+i*6+5) < 1984)  //防止数组溢出                        
 										{
