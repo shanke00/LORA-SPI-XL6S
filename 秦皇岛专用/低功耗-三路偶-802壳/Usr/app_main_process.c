@@ -16,6 +16,8 @@ _ntc ntc_temp; //NTC温度值变量
 uint32_t max31855_register_data = 0;  /*max31855的原始数据*/
 float ktc_fluc = 0;   //计算KTC的温度变化量
 
+uint8_t sleep_cnt;
+
 
 
 /**************************************************************************************************************************************
@@ -452,18 +454,27 @@ void app_main_handler(void)
 			bsp_spi_init();                   //硬件SPI初始化
 			bsp_chip_io_init();               //LORA模块其他控制IO初始化
 	
-            ad_chip_Power_init();               //AD转换芯片上电
-            iic_max31855_init();                 //CS拉高-MAX31855开始转换数据 
-            bsp_delay_us(200000);                //AD转换芯片上电后需要一点延时200ms     
+            ad_chip_Power_init();             //AD转换芯片上电
+            iic_max31855_init();              //CS拉高-MAX31855开始转换数据 
+            bsp_delay_us(200000);             //AD转换芯片上电后需要一点延时200ms     
             
             wakeup_times++;
         
-            sample_index1 = 0;
-            sample_index2 = 0;
-            sample_index3 = 0;
-        
-
-			step += 1;
+            sleep_cnt++;
+            if(sleep_cnt >= 2)
+            {
+                sleep_cnt = 0;
+                
+                sample_index1 = 0;
+                sample_index2 = 0;
+                sample_index3 = 0;                
+                step += 1;
+            }
+            else
+            {
+				Rtc_EnableFunc(RtcCount);
+				step = 5;                 
+            }        
 		break;
 		
 		case 6:
@@ -578,7 +589,7 @@ void app_main_handler(void)
                 samp_datas_old[2] = samp_datas[2];
                 step += 1;                                
             }
-            else if((ABS(samp_datas[0],samp_datas_old[0]) > 10))/*首先满足两个温度的差值大于1度*/
+            else if((ABS(samp_datas[0],samp_datas_old[0]) >= 20))/*首先满足两个温度的差值大于1度*/
             {
 //                ktc_fluc = ((float)ABS(samp_datas[0],samp_datas_old[0])/(float)samp_datas_old[0]); /*然后满足差值1%变化率*/
 //                ktc_fluc = __fabs(ktc_fluc);  //取浮点的绝对值
@@ -590,7 +601,7 @@ void app_main_handler(void)
                     step += 1;                                
 //                }
             }
-            else if((ABS(samp_datas[1],samp_datas_old[1]) > 10))/*首先满足两个温度的差值大于1度*/
+            else if((ABS(samp_datas[1],samp_datas_old[1]) >= 20))/*首先满足两个温度的差值大于1度*/
             {
 //                ktc_fluc = ((float)ABS(samp_datas[1],samp_datas_old[1])/(float)samp_datas_old[1]); /*然后满足差值1%变化率*/
 //                ktc_fluc = __fabs(ktc_fluc);  //取浮点的绝对值
@@ -602,7 +613,7 @@ void app_main_handler(void)
                     step += 1;                                
 //                }
             }
-            else if((ABS(samp_datas[2],samp_datas_old[2]) > 10))/*首先满足两个温度的差值大于1度*/
+            else if((ABS(samp_datas[2],samp_datas_old[2]) >= 20))/*首先满足两个温度的差值大于1度*/
             {
 //                ktc_fluc = ((float)ABS(samp_datas[1],samp_datas_old[1])/(float)samp_datas_old[1]); /*然后满足差值1%变化率*/
 //                ktc_fluc = __fabs(ktc_fluc);  //取浮点的绝对值
@@ -614,7 +625,7 @@ void app_main_handler(void)
                     step += 1;                                
 //                }
             }            
-            else if(wakeup_times >= 120)     /*30min 强制上报时间到了*/
+            else if(wakeup_times >= 120)     /*40min 强制上报时间到了*/
             {
                 wakeup_times = 0;              /*推迟强制上报时间*/
                 samp_datas_old[0] = samp_datas[0];

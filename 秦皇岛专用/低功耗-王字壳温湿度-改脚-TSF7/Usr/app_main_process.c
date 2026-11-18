@@ -469,13 +469,9 @@ void app_main_handler(void)
                 {
                     samp_datas[1] = 1000;
                 }
-				else if(samp_datas[1] > 30)  //调低3%
-				{
-					samp_datas[1] -= 30;
-				}
             }
 			
-            if((ABS(samp_datas[0],samp_datas_old[0]) > 13) || (ABS(samp_datas[1],samp_datas_old[1]) > 50))  /*2度  5%的湿度变化引起上报*/
+            if((ABS(samp_datas[0],samp_datas_old[0]) > 12) || (ABS(samp_datas[1],samp_datas_old[1]) > 30))  /*2度  5%的湿度变化引起上报*/
             {
                 wakeup_times = 0;              
                 

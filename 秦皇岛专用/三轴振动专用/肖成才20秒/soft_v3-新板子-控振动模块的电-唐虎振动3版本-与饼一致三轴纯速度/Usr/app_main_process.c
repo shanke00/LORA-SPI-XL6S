@@ -477,7 +477,7 @@ void app_main_handler(void)
 			start_main_timer(3000);
             wakeup_times++;
             sleep_cnt++;
-            if(sleep_cnt >= 1)
+            if(sleep_cnt >= 2)
             {
                 sleep_cnt = 0;
                 step += 1;
@@ -557,7 +557,7 @@ void app_main_handler(void)
 //						step = 5;                      /*继续休眠*/						
 //					}						
                 }
-				else if(wakeup_times >= 90)     /* 30min 强制上报时间到了*/
+				else if(wakeup_times >= 120)     /* 30min 强制上报时间到了*/
 				{
 					samp_datas_old[2] = samp_datas[2];
 

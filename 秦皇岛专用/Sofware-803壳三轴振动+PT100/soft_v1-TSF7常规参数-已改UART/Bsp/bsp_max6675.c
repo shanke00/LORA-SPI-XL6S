@@ -1,0 +1,81 @@
+#include "bsp_max6675.h"
+
+
+/***************************************IIC****************************/
+#define SPI_SCK_GPIO        2
+#define SPI_SCK_PIN         5
+
+#define SPI_SDA_GPIO        2
+#define SPI_SDA_PIN         3
+
+#define SPI_CS_GPIO         2
+#define SPI_CS_PIN          4
+
+
+#define SCL_H (Gpio_SetIO(SPI_SCK_GPIO,SPI_SCK_PIN,TRUE))
+#define SCL_L (Gpio_SetIO(SPI_SCK_GPIO,SPI_SCK_PIN,FALSE))
+
+#define SDA_H (Gpio_SetIO(SPI_SDA_GPIO,SPI_SDA_PIN,TRUE))
+#define SDA_L (Gpio_SetIO(SPI_SDA_GPIO,SPI_SDA_PIN,FALSE))
+
+
+#define CS_H (Gpio_SetIO(SPI_CS_GPIO,SPI_CS_PIN,TRUE))
+#define CS_L (Gpio_SetIO(SPI_CS_GPIO,SPI_CS_PIN,FALSE))
+
+
+#define SDA_STAT (Gpio_GetIO(SPI_SDA_GPIO,SPI_SDA_PIN))
+#define SCL_STAT (Gpio_GetIO(SPI_SCK_GPIO,SPI_SCK_PIN))
+/******************************************************************************/
+
+
+#define ABS(x,y) ((x) > (y) ? ((x) - (y)) : ((y) - (x)))
+
+
+
+static void delay_us(volatile uint16_t nCount)
+{
+  while(--nCount);
+}
+
+
+void iic_max31855_init(void)
+{
+  Gpio_InitIOExt(SPI_SCK_GPIO, SPI_SCK_PIN, GpioDirOut, FALSE, FALSE, FALSE, TRUE);
+  Gpio_InitIOExt(SPI_SDA_GPIO, SPI_SDA_PIN, GpioDirIn, FALSE, FALSE, FALSE, FALSE);
+  Gpio_InitIOExt(SPI_CS_GPIO, SPI_CS_PIN, GpioDirOut, FALSE, FALSE, FALSE, TRUE);
+    
+  CS_H;
+}
+
+
+uint32_t max31855_read_byte(void) 
+{
+    uint8_t i;
+    uint32_t value;
+    value = 0;
+
+    iic_gpio_init();
+    CS_L;
+
+    for (i = 0; i < 32; i++)
+    {
+        
+        SCL_H;
+        delay_us(2);
+        value <<= 1;
+        if(SDA_STAT)
+        {
+            value |= 1;
+        }
+        
+        SCL_L;
+        delay_us(2);
+    }
+    CS_H;
+    return value;
+}
+
+
+/******************************************************************************/
+
+

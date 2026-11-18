@@ -1,0 +1,33 @@
+---- white_list Matches (36 in 2 files) ----
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):static uint32_t white_list[64] = {0};	/* 白名单 64个 */
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):					white_list_len = ef_get_env_blob("white_list",white_list,64,NULL);	/* 从数据库中读出白名单准备比对 */
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):					ef_print("white_list len = %d \n",white_list_len);
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):						ef_print("%d ",white_list[i]);
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):						if(real_shibie_dec == white_list[i])
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):					white_list_len = ef_get_env_blob("white_list",white_list,256,NULL);  /* 从数据库中读出白名单 */
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):					ef_print("white_list len = %d \n",white_list_len);
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):						ef_print("%d ",white_list[i]);
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):							if(suiji_dec == white_list[i]) /* 替换旧的识别码 */
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):								white_list[i] = shibie_dec; /* 新码替换旧码 */
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):							white_list[white_list_pos] = shibie_dec; 
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):						ef_set_env_blob("white_list",white_list,256); /* 把白名单存入小型数据库 由于是UINT32，所以需要256个字节的空间*/
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):						white_list_len = ef_get_env_blob("white_list",white_list,256,NULL);	/* 从数据库中读出白名单 */
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):						ef_print("white_list len = %d \n",white_list_len);
+App_bl_polling.c (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\userapp\src):							ef_print("%d ",white_list[i]);
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;386    					white_list_len = ef_get_env_blob("white_list",white_list,64,NULL);	/* 从数据库中读出白名单准备比对 */
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;388    					ef_print("white_list len = %d \n",white_list_len);
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;392    						ef_print("%d ",white_list[i]);
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;499    						if(real_shibie_dec == white_list[i])
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;586    					white_list_len = ef_get_env_blob("white_list",white_list,256,NULL);  /* 从数据库中读出白名单 */
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;588    					ef_print("white_list len = %d \n",white_list_len);
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;592    						ef_print("%d ",white_list[i]);
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;627    							if(suiji_dec == white_list[i]) /* 替换旧的识别码 */
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;630    								white_list[i] = shibie_dec; /* 新码替换旧码 */
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;638    							white_list[white_list_pos] = shibie_dec; 
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;646    						ef_set_env_blob("white_list",white_list,256); /* 把白名单存入小型数据库 */
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;653    						white_list_len = ef_get_env_blob("white_list",white_list,256,NULL);	/* 从数据库中读出白名单 */
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;654    						ef_print("white_list len = %d \n",white_list_len);
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):;;;658    							ef_print("%d ",white_list[i]);
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):000998  77686974          DCB      "white_list",0
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):0009a4  77686974          DCB      "white_list len = %d \n",0
+App_bl_polling.txt (d:\zjb\viewmax_smartdoor\version_004_20190708\viewmax_smd\viewmax_smartdoor_app\project\list):                  white_list

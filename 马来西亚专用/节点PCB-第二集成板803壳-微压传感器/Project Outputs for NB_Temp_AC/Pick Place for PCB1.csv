@@ -1,0 +1,48 @@
+Altium Designer Pick and Place Locations
+E:\Projects\LORA_DATA_Sys\LORA-SPI-LLCC68\SPI_Node_git\½ÚµãPCB-µÚ¶þ¼¯³É°å803¿Ç\Project Outputs for NB_Temp_AC\Pick Place for PCB1.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       26/07/25
+Time:       10:56
+Revision:   259ba7fb0ff1b0149c7bbcd46440427bf77d4e62
+Variant:    No variations
+Units used: mm
+
+"Designator","Comment","Layer","Footprint","Center-X(mm)","Center-Y(mm)","Rotation","Description"
+"T1","IPEX","TopLayer","IPEX","16.4695","9.6520","90",""
+"U5","AC-DC-Module","TopLayer","SANMIN_PLB03A","77.7390","51.9830","180",""
+"P5","XH2.54-2P","TopLayer","XH2.54-2P","50.6730","54.6100","90","Header, 2-Pin"
+"U4","MAX31855","TopLayer","SOIC-8_150mil","8.3820","47.4980","180",""
+"U3","MAX31865","TopLayer","QFN-20_L5.0","20.1930","40.0050","90",""
+"U2","HC32L110_TSSOP20","TopLayer","TSSOP20","36.3220","33.6550","180",""
+"U1","LORA_M-XL6","TopLayer","M-XL6/8","35.7958","9.7790","180",""
+"R19","1M","TopLayer","0603R","13.3350","22.0980","270","ÌùÆ¬µç×è0603"
+"R7","68¦¸","TopLayer","0603R","9.2710","55.8800","90","ÌùÆ¬µç×è0603"
+"R6","68¦¸","TopLayer","0603R","7.4930","55.8800","90","ÌùÆ¬µç×è0603"
+"R5","1M","TopLayer","0603R","13.3350","25.5270","270","ÌùÆ¬µç×è0603"
+"R4","430¦¸","TopLayer","AXIAL-0.4","27.4320","40.0050","90","Resistor"
+"R3","1M","TopLayer","0603R","19.6850","25.5270","90","ÌùÆ¬µç×è0603"
+"R2","1M","TopLayer","0603R","19.6850","22.0980","90","ÌùÆ¬µç×è0603"
+"R1","10K","TopLayer","0603R","42.7990","41.4020","90","Resistor"
+"Q4","S8050","TopLayer","SOT-23","16.3830","22.0980","180",""
+"Q3","S8050","TopLayer","SOT-23","16.3830","25.5270","180",""
+"Q2","SI2301","TopLayer","SOT-23","23.1140","25.5270","180","P-Channel MOSFET"
+"Q1","SI2301","TopLayer","SOT-23","23.1140","22.0980","180","P-Channel MOSFET"
+"P3","Header 2","TopLayer","WJ15EDGRC-3.81-2P-LUODING","23.4950","53.4670","315","Header, 2-Pin"
+"P2","Header 3","TopLayer","WJ15EDGRC-3.81-3P-LUODING","36.9570","52.0700","0","Header, 3-Pin"
+"P1","Header 6","TopLayer","HDR1X6","43.4340","28.5750","270","Header, 6-Pin"
+"C16","0.01uF","TopLayer","0603C","11.0490","55.8800","90","Capacitor"
+"C15","0.01uF","TopLayer","0603C","8.3820","52.8320","0","Capacitor"
+"C14","0.01uF","TopLayer","0603C","5.7150","55.8800","270","Capacitor"
+"C13","0.1uF","TopLayer","0603C","3.1670","49.7840","0","Capacitor"
+"C12","0.1uF","TopLayer","0603C","20.4470","33.6630","90","Ceramic Capacitor,0603"
+"C9","0.1uF","TopLayer","0603C","28.7020","22.0980","90","Ceramic Capacitor,0603"
+"C8","0.1uF","TopLayer","0603C","22.2250","33.6550","90","Ceramic Capacitor,0603"
+"C7","4.7uF/16V","TopLayer","0603C","26.9240","22.0980","270","Ceramic Capacitor,0603"
+"C5","0.1uF","TopLayer","0603C","41.0210","41.4020","90","Ceramic Capacitor,0603"
+"C4","0.1uF","TopLayer","0603C","35.6870","41.4020","90","Ceramic Capacitor,0603"
+"C3","0.1uF","TopLayer","0603C","33.9090","41.4020","90","Ceramic Capacitor,0603"
+"C2","4.7uF/16V","TopLayer","0603C","39.2430","41.4020","90","Ceramic Capacitor,0603"
+"C1","0.1uF","TopLayer","0603C","37.4650","41.4020","270","Ceramic Capacitor,0603"

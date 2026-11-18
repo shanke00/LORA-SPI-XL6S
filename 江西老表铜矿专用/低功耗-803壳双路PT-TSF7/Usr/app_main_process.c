@@ -20,7 +20,7 @@ float pt100_resister = 0.0;           /* PT100的电阻值 */
 float pt100_resister2 = 0.0;           /* PT100的电阻值 */
 float pt100_temperature = 0.0;        /* PT100的温度值 */
 float pt100_temperature2 = 0.0;        /* PT100的温度值 */
-float ktc_fluc = 0;
+float ktc_fluc, ktc_fluc2;
 
 
 /**************************************************************************************************************************************
@@ -534,25 +534,31 @@ void app_main_handler(void)
 				
                 if((ABS(samp_datas[2],samp_datas_old[2]) > 15) || (ABS(samp_datas[3],samp_datas_old[3]) > 15))  /*1度  变化引起上报*/ 
                 {
-					ktc_fluc = ((float)ABS(samp_datas[2],samp_datas_old[2])/(float)samp_datas_old[2]); /*然后满足差值1%变化率*/
-					ktc_fluc = __fabs(ktc_fluc);  //取浮点的绝对值
-					
-					if(ktc_fluc >= 0.02)
-					{
+//					ktc_fluc = ((float)ABS(samp_datas[2],samp_datas_old[2])/(float)samp_datas_old[2]);  /*计算第一路的变化率*/
+//					ktc_fluc = __fabs(ktc_fluc);    //取浮点的绝对值
+
+//					ktc_fluc2 = ((float)ABS(samp_datas[3],samp_datas_old[3])/(float)samp_datas_old[3]); /*计算第二路的变化率*/
+//					ktc_fluc2 = __fabs(ktc_fluc2);  //取浮点的绝对值
+//                    
+//					
+//					if((ktc_fluc >= 0.02) || (ktc_fluc2 >= 0.02))
+//					{
 						wakeup_times = 0;              /*推迟强制上报时间*/
 						samp_datas_old[2] = samp_datas[2];
+                        samp_datas_old[3] = samp_datas[3];
 						step += 1;                                
-					}
-					else
-					{
-						Rtc_EnableFunc(RtcCount);
-						step = 5;                      /*继续休眠*/				
-					}
+//					}
+//					else
+//					{
+//						Rtc_EnableFunc(RtcCount);
+//						step = 5;                      /*继续休眠*/				
+//					}
                 }
                 else if(wakeup_times >= 90)     /*30分钟 强制上报时间到了*/
                 {
                     samp_datas_old[2] = samp_datas[2];
-
+                    samp_datas_old[3] = samp_datas[3];
+                    
                     wakeup_times = 0;
                     step += 1;
                 }

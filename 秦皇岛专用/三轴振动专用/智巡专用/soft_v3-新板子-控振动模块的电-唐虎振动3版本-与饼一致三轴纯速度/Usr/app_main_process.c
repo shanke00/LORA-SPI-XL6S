@@ -473,8 +473,8 @@ void app_main_handler(void)
 			bsp_chip_io_init();               //LORA模块其他控制IO初始化
 		    bsp_THZD_power_init();            //初始化之后立刻上电
 	
-
 			start_main_timer(3000);
+        
             wakeup_times++;
             sleep_cnt++;
             if(sleep_cnt >= 2)
@@ -557,7 +557,7 @@ void app_main_handler(void)
 //						step = 5;                      /*继续休眠*/						
 //					}						
                 }
-				else if(wakeup_times >= 60)     /* 35min 强制上报时间到了*/
+				else if(wakeup_times >= 130)     /* 35min 强制上报时间到了*/
 				{
 					samp_datas_old[2] = samp_datas[2];
 

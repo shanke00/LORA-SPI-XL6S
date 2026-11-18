@@ -37,7 +37,7 @@ I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
 I (..\Usr\app_main_process.h)(0x683708B7)
 F (..\Usr\includes.h)(0x682DBB22)()
-F (..\Usr\app_main_process.c)(0x6923C62A)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\app_main_process.o --omf_browse .\release\app_main_process.crf --depend .\release\app_main_process.d)
+F (..\Usr\app_main_process.c)(0x69AE196B)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\app_main_process.o --omf_browse .\release\app_main_process.crf --depend .\release\app_main_process.d)
 I (..\Usr\app_main_process.h)(0x683708B7)
 I (..\Usr\includes.h)(0x682DBB22)
 I (..\Std_Library\inc\ddl.h)(0x623AFC38)

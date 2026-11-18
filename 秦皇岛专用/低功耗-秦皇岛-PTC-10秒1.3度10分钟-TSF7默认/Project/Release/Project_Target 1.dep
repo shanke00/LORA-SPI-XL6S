@@ -1,0 +1,791 @@
+Dependencies for Project 'Project', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (..\Usr\main.c)(0x67F757E0)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\main.o --omf_browse .\release\main.crf --depend .\release\main.d)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Usr\includes.h)(0x66F24D78)()
+F (..\Usr\app_main_process.c)(0x6A965DEF)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\app_main_process.o --omf_browse .\release\app_main_process.crf --depend .\release\app_main_process.d)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+F (..\Bsp\bsp_adc.c)(0x67887A87)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\bsp_adc.o --omf_browse .\release\bsp_adc.crf --depend .\release\bsp_adc.d)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Bsp\bsp_systick.c)(0x65936B5A)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\bsp_systick.o --omf_browse .\release\bsp_systick.crf --depend .\release\bsp_systick.d)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Bsp\bsp_rtc.c)(0x623AFBF9)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\bsp_rtc.o --omf_browse .\release\bsp_rtc.crf --depend .\release\bsp_rtc.d)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Bsp\bsp_spi.c)(0x6788BBAA)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\bsp_spi.o --omf_browse .\release\bsp_spi.crf --depend .\release\bsp_spi.d)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Bsp\bsp_iic_device.c)(0x6788B012)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\bsp_iic_device.o --omf_browse .\release\bsp_iic_device.crf --depend .\release\bsp_iic_device.d)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Radio\bsp_crc.c)(0x65693619)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\bsp_crc.o --omf_browse .\release\bsp_crc.crf --depend .\release\bsp_crc.d)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+F (..\Radio\radio.c)(0x65962044)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\radio.o --omf_browse .\release\radio.crf --depend .\release\radio.d)
+I (C:\Keil_v5\ARM\ARMCC\include\math.h)(0x60252378)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Radio\sx126x.c)(0x6569324A)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\sx126x.o --omf_browse .\release\sx126x.crf --depend .\release\sx126x.d)
+I (C:\Keil_v5\ARM\ARMCC\include\math.h)(0x60252378)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Radio\sx126x-board.c)(0x659624B6)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\sx126x-board.o --omf_browse .\release\sx126x-board.crf --depend .\release\sx126x-board.d)
+I (..\Usr\includes.h)(0x66F24D78)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Bsp\bsp_systick.h)(0x659369F9)
+I (..\Bsp\bsp_rtc.h)(0x623AFBFA)
+I (..\Bsp\bsp_adc.h)(0x623AFBF7)
+I (..\Bsp\bsp_spi.h)(0x65D6F62D)
+I (..\Bsp\bsp_iic_device.h)(0x66F24D1F)
+I (..\Radio\bsp_crc.h)(0x6569365F)
+I (..\Radio\radio.h)(0x604C860C)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (..\Radio\sx126x.h)(0x5BBF0270)
+I (..\Radio\sx126x-board.h)(0x5BBF0D84)
+I (..\Usr\app_main_process.h)(0x623AFC47)
+F (..\Std_Library\src\adc.c)(0x623AFC3E)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\adc.o --omf_browse .\release\adc.crf --depend .\release\adc.d)
+I (..\Std_Library\inc\adc.h)(0x623AFC36)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\adt.c)(0x623AFC3E)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\adt.o --omf_browse .\release\adt.crf --depend .\release\adt.d)
+I (..\Std_Library\inc\adt.h)(0x623AFC37)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\bt.c)(0x623AFC3F)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\bt.o --omf_browse .\release\bt.crf --depend .\release\bt.d)
+I (..\Std_Library\inc\bt.h)(0x623AFC37)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\clk.c)(0x623AFC3F)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\clk.o --omf_browse .\release\clk.crf --depend .\release\clk.d)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\crc.c)(0x623AFC3F)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\crc.o --omf_browse .\release\crc.crf --depend .\release\crc.d)
+I (..\Std_Library\inc\crc.h)(0x623AFC38)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\ddl.c)(0x623AFC40)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\ddl.o --omf_browse .\release\ddl.crf --depend .\release\ddl.d)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\flash.c)(0x623AFC40)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\flash.o --omf_browse .\release\flash.crf --depend .\release\flash.d)
+I (..\Std_Library\inc\flash.h)(0x623AFC38)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\gpio.c)(0x623AFC40)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\gpio.o --omf_browse .\release\gpio.crf --depend .\release\gpio.d)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\i2c.c)(0x623AFC41)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\i2c.o --omf_browse .\release\i2c.crf --depend .\release\i2c.d)
+I (..\Std_Library\inc\i2c.h)(0x623AFC39)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\interrupts_hc32l110.c)(0x623AFC41)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\interrupts_hc32l110.o --omf_browse .\release\interrupts_hc32l110.crf --depend .\release\interrupts_hc32l110.d)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\lpm.c)(0x623AFC41)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\lpm.o --omf_browse .\release\lpm.crf --depend .\release\lpm.d)
+I (..\Std_Library\inc\lpm.h)(0x623AFC3A)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\lpt.c)(0x623AFC42)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\lpt.o --omf_browse .\release\lpt.crf --depend .\release\lpt.d)
+I (..\Std_Library\inc\lpt.h)(0x623AFC3A)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\lpuart.c)(0x623AFC42)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\lpuart.o --omf_browse .\release\lpuart.crf --depend .\release\lpuart.d)
+I (..\Std_Library\inc\lpuart.h)(0x623AFC3A)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\lvd.c)(0x623AFC42)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\lvd.o --omf_browse .\release\lvd.crf --depend .\release\lvd.d)
+I (..\Std_Library\inc\lvd.h)(0x623AFC3B)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\pca.c)(0x623AFC43)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\pca.o --omf_browse .\release\pca.crf --depend .\release\pca.d)
+I (..\Std_Library\inc\pca.h)(0x623AFC3B)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\reset.c)(0x623AFC43)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\reset.o --omf_browse .\release\reset.crf --depend .\release\reset.d)
+I (..\Std_Library\inc\reset.h)(0x623AFC3B)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\rtc.c)(0x623AFC43)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\rtc.o --omf_browse .\release\rtc.crf --depend .\release\rtc.d)
+I (..\Std_Library\inc\rtc.h)(0x623AFC3C)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\spi.c)(0x623AFC44)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\spi.o --omf_browse .\release\spi.crf --depend .\release\spi.d)
+I (..\Std_Library\inc\spi.h)(0x623AFC3C)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\trim.c)(0x623AFC44)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\trim.o --omf_browse .\release\trim.crf --depend .\release\trim.d)
+I (..\Std_Library\inc\trim.h)(0x623AFC3C)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\uart.c)(0x623AFC45)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\uart.o --omf_browse .\release\uart.crf --depend .\release\uart.d)
+I (..\Std_Library\inc\uart.h)(0x623AFC3D)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\vc.c)(0x623AFC45)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\vc.o --omf_browse .\release\vc.crf --depend .\release\vc.d)
+I (..\Std_Library\inc\vc.h)(0x623AFC3D)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\src\wdt.c)(0x623AFC45)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\wdt.o --omf_browse .\release\wdt.crf --depend .\release\wdt.d)
+I (..\Std_Library\inc\wdt.h)(0x623AFC3D)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)
+F (..\Std_Library\startup_hc32l110.s)(0x623AFC45)(--cpu Cortex-M0+ -g --apcs=interwork -IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include--pd "__UVISION_VERSION SETA 536"--list .\startup_hc32l110.lst --xref -o .\release\startup_hc32l110.o --depend .\release\startup_hc32l110.d)
+F (..\Std_Library\system_hc32l110.c)(0x623AFC46)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\system_hc32l110.o --omf_browse .\release\system_hc32l110.crf --depend .\release\system_hc32l110.d)
+I (..\Std_Library\base_types.h)(0x623AFC34)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (C:\Keil_v5\ARM\ARMCC\include\assert.h)(0x60252378)
+I (..\Std_Library\hc32l110.h)(0x623AFC36)
+I (..\Std_Library\core_cm0plus.h)(0x623AFC35)
+I (..\Std_Library\cmsis_version.h)(0x623AFC35)
+I (..\Std_Library\cmsis_compiler.h)(0x623AFC35)
+I (..\Std_Library\cmsis_armcc.h)(0x623AFC34)
+I (..\Std_Library\system_hc32l110.h)(0x623AFC46)
+I (..\Std_Library\inc\ddl.h)(0x623AFC38)
+I (..\Std_Library\inc\clk.h)(0x623AFC37)
+I (..\Std_Library\inc\interrupts_hc32l110.h)(0x623AFC3A)
+I (..\Std_Library\inc\gpio.h)(0x623AFC39)
+I (..\Std_Library\ddl_device.h)(0x623AFC35)

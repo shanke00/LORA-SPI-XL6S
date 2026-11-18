@@ -28,7 +28,7 @@ int32_t main(void)
     unused_gpio_init();
 	bsp_systick_init();
 
-    bsp_rtc_init(15);      /*RTC定时时间 最大32S 最小0.5S*/
+    bsp_rtc_init(20);      /*RTC定时时间 最大32S 最小0.5S*/
 	
 	bsp_spi_init();
 	bsp_chip_io_init();

@@ -554,7 +554,7 @@ void app_main_handler(void)
 //						step = 5;                      /*继续休眠*/						
 //					}						
                 }
-				else if(wakeup_times >= 60)     /* 40min 强制上报时间到了*/
+				else if(wakeup_times >= 120)     /* 40min 强制上报时间到了*/
 				{
 					samp_datas_old[7] = samp_datas[7];
 

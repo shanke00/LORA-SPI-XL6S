@@ -35,6 +35,6 @@
 ".\release\startup_hc32l110.o"
 ".\release\system_hc32l110.o"
 --strict --scatter ".\Release\Release.sct"
---summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers
 --list ".\Release.map" -o .\Release\Release.axf

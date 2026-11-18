@@ -481,8 +481,8 @@ void app_main_handler(void)
                 {
                     wakeup_times = 0;              /*推迟强制上报数据*/
 					
-					if(samp_datas[3] >= 3000)
-					{
+					if(samp_datas[3] >= 4000)
+					{ 
 						samp_datas[7] = 1;
 					}
 					else

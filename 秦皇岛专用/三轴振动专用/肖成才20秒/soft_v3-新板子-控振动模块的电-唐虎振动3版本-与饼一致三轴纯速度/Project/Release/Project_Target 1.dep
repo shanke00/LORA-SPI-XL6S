@@ -1,6 +1,6 @@
 Dependencies for Project 'Project', Target 'Target 1': (DO NOT MODIFY !)
 CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
-F (..\Usr\main.c)(0x6923C90C)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\main.o --omf_browse .\release\main.crf --depend .\release\main.d)
+F (..\Usr\main.c)(0x69C49590)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\main.o --omf_browse .\release\main.crf --depend .\release\main.d)
 I (..\Usr\includes.h)(0x682DBB22)
 I (..\Std_Library\inc\ddl.h)(0x623AFC38)
 I (..\Std_Library\base_types.h)(0x623AFC34)
@@ -37,7 +37,7 @@ I (..\Radio\sx126x.h)(0x5BBF0270)
 I (..\Radio\sx126x-board.h)(0x5BBF0D84)
 I (..\Usr\app_main_process.h)(0x683708B7)
 F (..\Usr\includes.h)(0x682DBB22)()
-F (..\Usr\app_main_process.c)(0x69A667FD)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\app_main_process.o --omf_browse .\release\app_main_process.crf --depend .\release\app_main_process.d)
+F (..\Usr\app_main_process.c)(0x69C495C2)(--c99 -c --cpu Cortex-M0+ -g -O1 -Otime --apcs=interwork --split_sections -I ..\Std_Library\inc -I ..\Std_Library -I ..\Usr -I ..\Bsp -I ..\Radio-IC:\Users\Administrator\AppData\Local\Arm\Packs\HDSC\HC32L110\1.0.3\Device\Include-D__UVISION_VERSION="536"-o .\release\app_main_process.o --omf_browse .\release\app_main_process.crf --depend .\release\app_main_process.d)
 I (..\Usr\app_main_process.h)(0x683708B7)
 I (..\Usr\includes.h)(0x682DBB22)
 I (..\Std_Library\inc\ddl.h)(0x623AFC38)
